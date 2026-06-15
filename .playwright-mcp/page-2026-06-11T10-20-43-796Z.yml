@@ -1,0 +1,286 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - link "MaaPura Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e16]:
+            - generic [ref=e17]: MaaPura
+            - generic [ref=e18]: The Village OS
+      - generic [ref=e19]:
+        - link "Home" [ref=e20] [cursor=pointer]:
+          - /url: /
+        - link "About" [ref=e21] [cursor=pointer]:
+          - /url: /about
+        - link "Modules" [ref=e22] [cursor=pointer]:
+          - /url: /modules
+        - link "GramaShoppe" [ref=e23] [cursor=pointer]:
+          - /url: /shop
+          - text: GramaShoppe
+        - link "Donate" [ref=e25] [cursor=pointer]:
+          - /url: /donate
+        - link "Events" [ref=e26] [cursor=pointer]:
+          - /url: /events
+        - link "CSR" [ref=e27] [cursor=pointer]:
+          - /url: /csr
+        - link "Pulse" [ref=e28] [cursor=pointer]:
+          - /url: /pulse
+        - link "Find Village →" [ref=e30] [cursor=pointer]:
+          - /url: /login
+      - link "🛒 Cart" [ref=e33] [cursor=pointer]:
+        - /url: /shop/cart
+        - generic [ref=e34]: 🛒
+        - generic [ref=e35]: Cart
+    - generic [ref=e37]:
+      - generic [ref=e38]: 🇮🇳 INDIA'S VILLAGE MARKETPLACE
+      - heading "Handcrafted Treasures from Real Villages" [level=1] [ref=e40]:
+        - text: Handcrafted Treasures
+        - text: from Real Villages
+      - paragraph [ref=e41]: Each purchase directly empowers artisans. 85% goes straight to the maker — no middlemen, no exploitative margins.
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: 85%
+          - generic [ref=e45]: To Artisan
+        - generic [ref=e46]:
+          - generic [ref=e47]: 10%
+          - generic [ref=e48]: Platform
+        - generic [ref=e49]:
+          - generic [ref=e50]: 5%
+          - generic [ref=e51]: Village Fund
+      - generic [ref=e53]:
+        - generic [ref=e54]: 🔍
+        - textbox "Search Pochampally sarees, Kondapalli toys, organic honey…" [ref=e55]
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e58]: 200+
+          - generic [ref=e59]: PRODUCTS
+        - generic [ref=e60]:
+          - generic [ref=e61]: 3+
+          - generic [ref=e62]: VILLAGES
+        - generic [ref=e63]:
+          - generic [ref=e64]: 100%
+          - generic [ref=e65]: KYC VERIFIED
+        - generic [ref=e66]:
+          - generic [ref=e67]: 85%
+          - generic [ref=e68]: TO ARTISAN
+    - generic [ref=e70]:
+      - button "🏪 All Products" [ref=e71] [cursor=pointer]:
+        - generic [ref=e72]: 🏪
+        - text: All Products
+      - button "🧶 Handloom" [ref=e73] [cursor=pointer]:
+        - generic [ref=e74]: 🧶
+        - text: Handloom
+      - button "🏺 Handicrafts" [ref=e75] [cursor=pointer]:
+        - generic [ref=e76]: 🏺
+        - text: Handicrafts
+      - button "🌾 Farm Fresh" [ref=e77] [cursor=pointer]:
+        - generic [ref=e78]: 🌾
+        - text: Farm Fresh
+      - button "🌿 Nature" [ref=e79] [cursor=pointer]:
+        - generic [ref=e80]: 🌿
+        - text: Nature
+      - button "🎨 Tribal Art" [ref=e81] [cursor=pointer]:
+        - generic [ref=e82]: 🎨
+        - text: Tribal Art
+      - button "🍯 Local Foods" [ref=e83] [cursor=pointer]:
+        - generic [ref=e84]: 🍯
+        - text: Local Foods
+      - button "🫙 Pottery" [ref=e85] [cursor=pointer]:
+        - generic [ref=e86]: 🫙
+        - text: Pottery
+      - button "💍 Jewellery" [ref=e87] [cursor=pointer]:
+        - generic [ref=e88]: 💍
+        - text: Jewellery
+      - combobox [ref=e90]:
+        - option "Newest" [selected]
+        - option "Most Popular"
+        - option "Top Rated"
+        - 'option "Price: Low → High"'
+        - 'option "Price: High → Low"'
+        - option "GI Tagged First"
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]: 💚
+        - generic [ref=e94]:
+          - generic [ref=e95]: Every rupee is fully transparent
+          - generic [ref=e96]: MaaPura GramaShoppe operates on radical transparency. No hidden commissions. Every product shows exactly where the money goes.
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - generic [ref=e99]: 85%
+            - generic [ref=e100]: To Artisan
+          - generic [ref=e101]:
+            - generic [ref=e102]: 10%
+            - generic [ref=e103]: Platform
+          - generic [ref=e104]:
+            - generic [ref=e105]: 5%
+            - generic [ref=e106]: Village Fund
+      - heading "🏪 All Products" [level=2] [ref=e112]
+      - generic [ref=e170]:
+        - generic [ref=e171]:
+          - generic [ref=e172]: 🔒
+          - generic [ref=e173]:
+            - generic [ref=e174]: Secure Payments
+            - generic [ref=e175]: Razorpay — PCI DSS compliant
+        - generic [ref=e176]:
+          - generic [ref=e177]: 📦
+          - generic [ref=e178]:
+            - generic [ref=e179]: Eco Packaging
+            - generic [ref=e180]: Sustainably packed from village
+        - generic [ref=e181]:
+          - generic [ref=e182]: 🔄
+          - generic [ref=e183]:
+            - generic [ref=e184]: 7-Day Returns
+            - generic [ref=e185]: Easy return for damaged items
+        - generic [ref=e186]:
+          - generic [ref=e187]: ✅
+          - generic [ref=e188]:
+            - generic [ref=e189]: KYC-Verified Sellers
+            - generic [ref=e190]: Every artisan is identity-checked
+    - contentinfo [ref=e191]:
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - generic [ref=e195]:
+            - generic [ref=e197]:
+              - img [ref=e199]
+              - generic [ref=e207]:
+                - generic [ref=e208]: MaaPura
+                - generic [ref=e209]: The Village OS
+            - paragraph [ref=e210]: India's first Village Operating System — digitising 95+ villages across Telangana with KYC, health, economy, green, and governance modules.
+            - generic [ref=e211]:
+              - paragraph [ref=e212]: "\"If a country is to be corruption free and become a nation of beautiful minds, I strongly feel there are three key societal members who can make a difference.\""
+              - paragraph [ref=e213]: — Dr. A.P.J. Abdul Kalam
+            - paragraph [ref=e214]: An initiative of Igniting Minds Organisation
+          - generic [ref=e215]:
+            - heading "Quick Links" [level=3] [ref=e216]
+            - list [ref=e217]:
+              - listitem [ref=e218]:
+                - link "Home" [ref=e219] [cursor=pointer]:
+                  - /url: /
+                  - text: Home
+              - listitem [ref=e221]:
+                - link "About Us" [ref=e222] [cursor=pointer]:
+                  - /url: /about
+                  - text: About Us
+              - listitem [ref=e224]:
+                - link "Modules" [ref=e225] [cursor=pointer]:
+                  - /url: /modules
+                  - text: Modules
+              - listitem [ref=e227]:
+                - link "GramaShoppe" [ref=e228] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e230]:
+                - link "Donate" [ref=e231] [cursor=pointer]:
+                  - /url: /donate
+                  - text: Donate
+              - listitem [ref=e233]:
+                - link "Events" [ref=e234] [cursor=pointer]:
+                  - /url: /events
+                  - text: Events
+              - listitem [ref=e236]:
+                - link "CSR Partner" [ref=e237] [cursor=pointer]:
+                  - /url: /csr
+                  - text: CSR Partner
+              - listitem [ref=e239]:
+                - link "Pulse" [ref=e240] [cursor=pointer]:
+                  - /url: /pulse
+                  - text: Pulse
+          - generic [ref=e242]:
+            - heading "Modules" [level=3] [ref=e243]
+            - list [ref=e244]:
+              - listitem [ref=e245]:
+                - link "VillageKYC" [ref=e246] [cursor=pointer]:
+                  - /url: /modules
+                  - text: VillageKYC
+              - listitem [ref=e248]:
+                - link "HealthPlus" [ref=e249] [cursor=pointer]:
+                  - /url: /modules
+                  - text: HealthPlus
+              - listitem [ref=e251]:
+                - link "EconoRise" [ref=e252] [cursor=pointer]:
+                  - /url: /modules
+                  - text: EconoRise
+              - listitem [ref=e254]:
+                - link "GreenVillage" [ref=e255] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GreenVillage
+              - listitem [ref=e257]:
+                - link "GramaShoppe" [ref=e258] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e260]:
+                - link "GovConnect" [ref=e261] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GovConnect
+              - listitem [ref=e263]:
+                - link "SakhiNet" [ref=e264] [cursor=pointer]:
+                  - /url: /modules
+                  - text: SakhiNet
+          - generic [ref=e266]:
+            - heading "Connect" [level=3] [ref=e267]
+            - generic [ref=e268]:
+              - link "✉ hello@maapura.org" [ref=e269] [cursor=pointer]:
+                - /url: mailto:hello@maapura.org
+                - generic [ref=e270]: ✉
+                - text: hello@maapura.org
+              - link "🌐 maapura.org" [ref=e271] [cursor=pointer]:
+                - /url: https://maapura.org
+                - generic [ref=e272]: 🌐
+                - text: maapura.org
+              - generic [ref=e273]:
+                - generic [ref=e274]: 📍
+                - text: Hyderabad, Telangana
+            - heading "Follow Us" [level=3] [ref=e275]
+            - generic [ref=e276]:
+              - link "WhatsApp" [ref=e277] [cursor=pointer]:
+                - /url: https://wa.me/919000000000
+                - img [ref=e278]
+              - link "Instagram" [ref=e280] [cursor=pointer]:
+                - /url: https://instagram.com/maapura
+                - img [ref=e281]
+              - link "Twitter/X" [ref=e283] [cursor=pointer]:
+                - /url: https://twitter.com/maapura_org
+                - img [ref=e284]
+              - link "Facebook" [ref=e286] [cursor=pointer]:
+                - /url: https://facebook.com/maapura
+                - img [ref=e287]
+        - generic [ref=e289]:
+          - generic [ref=e290]:
+            - generic [ref=e291]: 🏛️
+            - text: 80G Tax Benefit
+          - generic [ref=e292]:
+            - generic [ref=e293]: 🌐
+            - text: NGO Darpan
+          - generic [ref=e294]:
+            - generic [ref=e295]: ✅
+            - text: Section 8
+          - generic [ref=e296]:
+            - generic [ref=e297]: 🇮🇳
+            - text: Regd. India
+          - generic [ref=e298]:
+            - generic [ref=e299]: 🌱
+            - text: 95+ Villages · 1.2 Lakh+ Lives
+        - generic [ref=e300]:
+          - link "Privacy Policy" [ref=e301] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=e302] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=e303] [cursor=pointer]:
+            - /url: /refund
+          - link "Cancellation Policy" [ref=e304] [cursor=pointer]:
+            - /url: /cancellation
+          - link "Shipping Policy" [ref=e305] [cursor=pointer]:
+            - /url: /shipping
+          - link "Contact Us" [ref=e306] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e307]:
+          - generic [ref=e308]: © 2026 Igniting Minds Organisation · All rights reserved
+          - generic [ref=e309]:
+            - link "Privacy Policy" [ref=e310] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Use" [ref=e311] [cursor=pointer]:
+              - /url: /terms
+            - generic [ref=e312]: ·
+            - generic [ref=e313]: maapura.org
+  - alert [ref=e314]

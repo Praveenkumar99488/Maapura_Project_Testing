@@ -1,0 +1,347 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e805]:
+    - navigation [ref=e806]:
+      - link "MaaPura Home" [ref=e808] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e809]:
+          - img [ref=e811]
+          - generic [ref=e819]:
+            - generic [ref=e820]: MaaPura
+            - generic [ref=e821]: The Village OS
+      - generic [ref=e822]:
+        - link "Home" [ref=e823] [cursor=pointer]:
+          - /url: /
+        - link "About" [ref=e824] [cursor=pointer]:
+          - /url: /about
+        - link "Modules" [ref=e825] [cursor=pointer]:
+          - /url: /modules
+        - link "GramaShoppe" [ref=e826] [cursor=pointer]:
+          - /url: /shop
+        - link "Donate" [ref=e827] [cursor=pointer]:
+          - /url: /donate
+          - text: Donate
+        - link "Events" [ref=e829] [cursor=pointer]:
+          - /url: /events
+        - link "CSR" [ref=e830] [cursor=pointer]:
+          - /url: /csr
+        - link "Pulse" [ref=e831] [cursor=pointer]:
+          - /url: /pulse
+        - link "Find Village →" [ref=e833] [cursor=pointer]:
+          - /url: /login
+      - generic [ref=e836]: 80G Registered
+    - generic [ref=e838]:
+      - generic [ref=e841]: 80G Certified · FCRA Compliant · Real-time Tracking
+      - heading "Support a Village. Change a Life." [level=1] [ref=e842]:
+        - text: Support a Village.
+        - text: Change a Life.
+      - paragraph [ref=e843]: 100% of your donation reaches the village. Complete fund transparency, 80G tax certificate, and real-time impact tracking.
+      - generic [ref=e844]:
+        - generic [ref=e845]:
+          - generic [ref=e846]: ₹1.2Cr+
+          - generic [ref=e847]: Raised So Far
+        - generic [ref=e848]:
+          - generic [ref=e849]: "12"
+          - generic [ref=e850]: Villages Served
+        - generic [ref=e851]:
+          - generic [ref=e852]: 80G
+          - generic [ref=e853]: Tax Exemption
+        - generic [ref=e854]:
+          - generic [ref=e855]: 100%
+          - generic [ref=e856]: Transparency
+    - generic [ref=e858]:
+      - generic [ref=e859]:
+        - generic [ref=e860]:
+          - generic [ref=e862]:
+            - generic [ref=e863]: "1"
+            - generic [ref=e864]: Select Cause
+          - generic [ref=e867]:
+            - generic [ref=e868]: "2"
+            - generic [ref=e869]: Your Details
+          - generic [ref=e872]:
+            - generic [ref=e873]: "3"
+            - generic [ref=e874]: Payment
+        - generic [ref=e875]:
+          - generic [ref=e876]:
+            - generic [ref=e877]: Giving Frequency
+            - generic [ref=e878]:
+              - button "One-Time" [ref=e879] [cursor=pointer]
+              - button "♻️ Monthly" [ref=e880] [cursor=pointer]
+              - button "Quarterly" [ref=e881] [cursor=pointer]
+              - button "Annual" [ref=e882] [cursor=pointer]
+          - generic [ref=e883]:
+            - generic [ref=e884]: Choose a Cause
+            - generic [ref=e885]:
+              - button "🏘️ Adopt Village Become patron of a village — infrastructure, education, health From ₹1,00,000" [ref=e886] [cursor=pointer]:
+                - generic [ref=e887]: 🏘️
+                - generic [ref=e888]: Adopt Village
+                - generic [ref=e889]: Become patron of a village — infrastructure, education, health
+                - generic [ref=e890]: From ₹1,00,000
+              - button "🧓 Adopt Mother Sponsor a lonely senior's meals, medicines and care visits From ₹12,000/yr" [ref=e891] [cursor=pointer]:
+                - generic [ref=e892]: 🧓
+                - generic [ref=e893]: Adopt Mother
+                - generic [ref=e894]: Sponsor a lonely senior's meals, medicines and care visits
+                - generic [ref=e895]: From ₹12,000/yr
+              - button "🍽️ Community Kitchen Fund hot nutritious meals for elders & school children From ₹25,000" [ref=e896] [cursor=pointer]:
+                - generic [ref=e897]: 🍽️
+                - generic [ref=e898]: Community Kitchen
+                - generic [ref=e899]: Fund hot nutritious meals for elders & school children
+                - generic [ref=e900]: From ₹25,000
+              - button "🌳 1000 Trees Plant native trees — combat erosion, restore green cover From ₹50,000" [ref=e901] [cursor=pointer]:
+                - generic [ref=e902]: 🌳
+                - generic [ref=e903]: 1000 Trees
+                - generic [ref=e904]: Plant native trees — combat erosion, restore green cover
+                - generic [ref=e905]: From ₹50,000
+              - button "🎓 Scholarship Support a village child's education from school to college From ₹15,000" [ref=e906] [cursor=pointer]:
+                - generic [ref=e907]: 🎓
+                - generic [ref=e908]: Scholarship
+                - generic [ref=e909]: Support a village child's education from school to college
+                - generic [ref=e910]: From ₹15,000
+              - button "🏥 Health Camp Fund doctors, medicines, diagnostic equipment for villages From ₹30,000" [ref=e911] [cursor=pointer]:
+                - generic [ref=e912]: 🏥
+                - generic [ref=e913]: Health Camp
+                - generic [ref=e914]: Fund doctors, medicines, diagnostic equipment for villages
+                - generic [ref=e915]: From ₹30,000
+              - button "💧 Clean Water Rainwater harvesting & borewell for drinking water access From ₹500" [ref=e916] [cursor=pointer]:
+                - generic [ref=e917]: 💧
+                - generic [ref=e918]: Clean Water
+                - generic [ref=e919]: Rainwater harvesting & borewell for drinking water access
+                - generic [ref=e920]: From ₹500
+              - button "🙏 General Fund Directed by village gram panchayat for highest need Any amount" [ref=e921] [cursor=pointer]:
+                - generic [ref=e922]: 🙏
+                - generic [ref=e923]: General Fund
+                - generic [ref=e924]: Directed by village gram panchayat for highest need
+                - generic [ref=e925]: Any amount
+          - generic [ref=e926]:
+            - generic [ref=e927]:
+              - generic [ref=e928]:
+                - heading "Select Amount" [level=3] [ref=e929]
+                - paragraph [ref=e930]: → ₹500 to village fund
+              - generic [ref=e931]: ₹500
+            - generic [ref=e932]:
+              - generic [ref=e933]:
+                - button "₹500" [ref=e934] [cursor=pointer]
+                - button "₹1,000" [ref=e935] [cursor=pointer]
+                - button "₹2,500" [ref=e936] [cursor=pointer]
+              - generic [ref=e937]:
+                - generic [ref=e938]: ₹
+                - spinbutton [ref=e939]
+            - generic [ref=e940]:
+              - generic [ref=e941]: ℹ️
+              - paragraph [ref=e942]: Donations above ₹500 are eligible for 80G deduction. Provide your PAN in the next step.
+          - generic [ref=e943]:
+            - generic [ref=e944]: 80G Certificate Preview
+            - generic [ref=e945]: "Igniting Minds Organisation · CIN: U85110TG2012NPL082678"
+            - generic [ref=e946]:
+              - generic [ref=e947]:
+                - generic [ref=e948]: Cert Year
+                - generic [ref=e949]: 2026–2027
+              - generic [ref=e950]:
+                - generic [ref=e951]: Donation Amount
+                - generic [ref=e952]: ₹500
+            - generic [ref=e953]:
+              - generic [ref=e954]: ✅ Claim 50% deduction = ₹250 saved
+              - generic [ref=e955]: under Section 80G of the Income Tax Act
+          - button "Continue → Donor Details" [ref=e956] [cursor=pointer]
+      - generic [ref=e958]:
+        - generic [ref=e959]:
+          - generic [ref=e960]: 🙏
+          - heading "General Fund" [level=3] [ref=e961]
+          - paragraph [ref=e962]: Directed by village gram panchayat for highest need
+          - generic [ref=e963]:
+            - generic [ref=e964]: Your Impact
+            - generic [ref=e965]: ₹500 to village fund
+        - generic [ref=e966]:
+          - generic [ref=e967]: Why Give with MaaPura
+          - generic [ref=e968]:
+            - generic [ref=e969]: 🔒
+            - generic [ref=e970]:
+              - generic [ref=e971]: 100% Secure
+              - generic [ref=e972]: Razorpay · PCI DSS compliant
+          - generic [ref=e973]:
+            - generic [ref=e974]: 📋
+            - generic [ref=e975]:
+              - generic [ref=e976]: 80G Certificate
+              - generic [ref=e977]: Auto-emailed after payment
+          - generic [ref=e978]:
+            - generic [ref=e979]: 🌐
+            - generic [ref=e980]:
+              - generic [ref=e981]: FCRA Compliant
+              - generic [ref=e982]: Licensed for foreign donations
+          - generic [ref=e983]:
+            - generic [ref=e984]: 📊
+            - generic [ref=e985]:
+              - generic [ref=e986]: Real-time Tracking
+              - generic [ref=e987]: See your impact update live
+          - generic [ref=e988]:
+            - generic [ref=e989]: ✅
+            - generic [ref=e990]:
+              - generic [ref=e991]: Zero Overheads
+              - generic [ref=e992]: 100% reaches the village
+        - generic [ref=e993]:
+          - generic [ref=e994]: Recent Donations
+          - generic [ref=e995]:
+            - generic [ref=e996]:
+              - generic [ref=e997]: Priya R. · Bengaluru
+              - generic [ref=e998]: Trees 🌳
+            - generic [ref=e999]: ₹5,000
+          - generic [ref=e1000]:
+            - generic [ref=e1001]:
+              - generic [ref=e1002]: Ravi K. · Hyderabad
+              - generic [ref=e1003]: Mother 🧓
+            - generic [ref=e1004]: ₹12,000
+          - generic [ref=e1005]:
+            - generic [ref=e1006]:
+              - generic [ref=e1007]: Anon. · Mumbai
+              - generic [ref=e1008]: General 🙏
+            - generic [ref=e1009]: ₹1,000
+        - generic [ref=e1010]:
+          - strong [ref=e1011]: Igniting Minds Organisation
+          - text: 80G & 12A Certified · FCRA Licensed
+          - text: "CIN: U85110TG2012NPL082678"
+    - contentinfo [ref=e1012]:
+      - generic [ref=e1014]:
+        - generic [ref=e1015]:
+          - generic [ref=e1016]:
+            - generic [ref=e1018]:
+              - img [ref=e1020]
+              - generic [ref=e1028]:
+                - generic [ref=e1029]: MaaPura
+                - generic [ref=e1030]: The Village OS
+            - paragraph [ref=e1031]: India's first Village Operating System — digitising 95+ villages across Telangana with KYC, health, economy, green, and governance modules.
+            - generic [ref=e1032]:
+              - paragraph [ref=e1033]: "\"If a country is to be corruption free and become a nation of beautiful minds, I strongly feel there are three key societal members who can make a difference.\""
+              - paragraph [ref=e1034]: — Dr. A.P.J. Abdul Kalam
+            - paragraph [ref=e1035]: An initiative of Igniting Minds Organisation
+          - generic [ref=e1036]:
+            - heading "Quick Links" [level=3] [ref=e1037]
+            - list [ref=e1038]:
+              - listitem [ref=e1039]:
+                - link "Home" [ref=e1040] [cursor=pointer]:
+                  - /url: /
+                  - text: Home
+              - listitem [ref=e1042]:
+                - link "About Us" [ref=e1043] [cursor=pointer]:
+                  - /url: /about
+                  - text: About Us
+              - listitem [ref=e1045]:
+                - link "Modules" [ref=e1046] [cursor=pointer]:
+                  - /url: /modules
+                  - text: Modules
+              - listitem [ref=e1048]:
+                - link "GramaShoppe" [ref=e1049] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e1051]:
+                - link "Donate" [ref=e1052] [cursor=pointer]:
+                  - /url: /donate
+                  - text: Donate
+              - listitem [ref=e1054]:
+                - link "Events" [ref=e1055] [cursor=pointer]:
+                  - /url: /events
+                  - text: Events
+              - listitem [ref=e1057]:
+                - link "CSR Partner" [ref=e1058] [cursor=pointer]:
+                  - /url: /csr
+                  - text: CSR Partner
+              - listitem [ref=e1060]:
+                - link "Pulse" [ref=e1061] [cursor=pointer]:
+                  - /url: /pulse
+                  - text: Pulse
+          - generic [ref=e1063]:
+            - heading "Modules" [level=3] [ref=e1064]
+            - list [ref=e1065]:
+              - listitem [ref=e1066]:
+                - link "VillageKYC" [ref=e1067] [cursor=pointer]:
+                  - /url: /modules
+                  - text: VillageKYC
+              - listitem [ref=e1069]:
+                - link "HealthPlus" [ref=e1070] [cursor=pointer]:
+                  - /url: /modules
+                  - text: HealthPlus
+              - listitem [ref=e1072]:
+                - link "EconoRise" [ref=e1073] [cursor=pointer]:
+                  - /url: /modules
+                  - text: EconoRise
+              - listitem [ref=e1075]:
+                - link "GreenVillage" [ref=e1076] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GreenVillage
+              - listitem [ref=e1078]:
+                - link "GramaShoppe" [ref=e1079] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e1081]:
+                - link "GovConnect" [ref=e1082] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GovConnect
+              - listitem [ref=e1084]:
+                - link "SakhiNet" [ref=e1085] [cursor=pointer]:
+                  - /url: /modules
+                  - text: SakhiNet
+          - generic [ref=e1087]:
+            - heading "Connect" [level=3] [ref=e1088]
+            - generic [ref=e1089]:
+              - link "✉ hello@maapura.org" [ref=e1090] [cursor=pointer]:
+                - /url: mailto:hello@maapura.org
+                - generic [ref=e1091]: ✉
+                - text: hello@maapura.org
+              - link "🌐 maapura.org" [ref=e1092] [cursor=pointer]:
+                - /url: https://maapura.org
+                - generic [ref=e1093]: 🌐
+                - text: maapura.org
+              - generic [ref=e1094]:
+                - generic [ref=e1095]: 📍
+                - text: Hyderabad, Telangana
+            - heading "Follow Us" [level=3] [ref=e1096]
+            - generic [ref=e1097]:
+              - link "WhatsApp" [ref=e1098] [cursor=pointer]:
+                - /url: https://wa.me/919000000000
+                - img [ref=e1099]
+              - link "Instagram" [ref=e1101] [cursor=pointer]:
+                - /url: https://instagram.com/maapura
+                - img [ref=e1102]
+              - link "Twitter/X" [ref=e1104] [cursor=pointer]:
+                - /url: https://twitter.com/maapura_org
+                - img [ref=e1105]
+              - link "Facebook" [ref=e1107] [cursor=pointer]:
+                - /url: https://facebook.com/maapura
+                - img [ref=e1108]
+        - generic [ref=e1110]:
+          - generic [ref=e1111]:
+            - generic [ref=e1112]: 🏛️
+            - text: 80G Tax Benefit
+          - generic [ref=e1113]:
+            - generic [ref=e1114]: 🌐
+            - text: NGO Darpan
+          - generic [ref=e1115]:
+            - generic [ref=e1116]: ✅
+            - text: Section 8
+          - generic [ref=e1117]:
+            - generic [ref=e1118]: 🇮🇳
+            - text: Regd. India
+          - generic [ref=e1119]:
+            - generic [ref=e1120]: 🌱
+            - text: 95+ Villages · 1.2 Lakh+ Lives
+        - generic [ref=e1121]:
+          - link "Privacy Policy" [ref=e1122] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=e1123] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=e1124] [cursor=pointer]:
+            - /url: /refund
+          - link "Cancellation Policy" [ref=e1125] [cursor=pointer]:
+            - /url: /cancellation
+          - link "Shipping Policy" [ref=e1126] [cursor=pointer]:
+            - /url: /shipping
+          - link "Contact Us" [ref=e1127] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e1128]:
+          - generic [ref=e1129]: © 2026 Igniting Minds Organisation · All rights reserved
+          - generic [ref=e1130]:
+            - link "Privacy Policy" [ref=e1131] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Use" [ref=e1132] [cursor=pointer]:
+              - /url: /terms
+            - generic [ref=e1133]: ·
+            - generic [ref=e1134]: maapura.org
+  - alert [ref=e213]: Donate to Villages

@@ -1,0 +1,378 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e440]:
+    - navigation [ref=e441]:
+      - link "MaaPura Home" [ref=e443] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e444]:
+          - img [ref=e446]
+          - generic [ref=e454]:
+            - generic [ref=e455]: MaaPura
+            - generic [ref=e456]: The Village OS
+      - generic [ref=e457]:
+        - link "Home" [ref=e458] [cursor=pointer]:
+          - /url: /
+        - link "About" [ref=e459] [cursor=pointer]:
+          - /url: /about
+          - text: About
+        - link "Modules" [ref=e461] [cursor=pointer]:
+          - /url: /modules
+        - link "GramaShoppe" [ref=e462] [cursor=pointer]:
+          - /url: /shop
+        - link "Donate" [ref=e463] [cursor=pointer]:
+          - /url: /donate
+        - link "Events" [ref=e464] [cursor=pointer]:
+          - /url: /events
+        - link "CSR" [ref=e465] [cursor=pointer]:
+          - /url: /csr
+        - link "Pulse" [ref=e466] [cursor=pointer]:
+          - /url: /pulse
+        - link "Find Village →" [ref=e468] [cursor=pointer]:
+          - /url: /login
+    - generic [ref=e470]:
+      - generic [ref=e471]: 🌾 Igniting Minds Organization · Est. 2022
+      - heading "The Digital Spine of India's Villages." [level=1] [ref=e473]:
+        - text: The Digital Spine of
+        - text: India's Villages.
+      - paragraph [ref=e474]: A private, KYC-verified Village Operating System built to honour Dr. APJ Abdul Kalam's PURA vision — connecting every Indian village to 21st-century digital infrastructure.
+      - generic [ref=e475]:
+        - generic [ref=e476]:
+          - generic [ref=e477]: "16"
+          - generic [ref=e478]: Integrated Modules
+        - generic [ref=e479]:
+          - generic [ref=e480]: 200+
+          - generic [ref=e481]: Gov. Schemes
+        - generic [ref=e482]:
+          - generic [ref=e483]: 85%
+          - generic [ref=e484]: Artisan Revenue
+        - generic [ref=e485]:
+          - generic [ref=e486]: "8"
+          - generic [ref=e487]: LVI Pillars
+    - generic [ref=e488]:
+      - generic [ref=e489]:
+        - generic [ref=e492]:
+          - heading "Our Mission" [level=2] [ref=e493]
+          - paragraph [ref=e494]: Why MaaPura exists
+        - generic [ref=e495]:
+          - generic [ref=e496]:
+            - paragraph [ref=e497]: MaaPura exists to give every Indian village a complete, private, secure digital operating system — free from surveillance capitalism, free from data exploitation, and free from the noise of the open internet.
+            - paragraph [ref=e498]: We believe villages are not problems to be solved. They are communities with immense knowledge, culture, and talent that need modern digital tools — not just a basic website or a WhatsApp group, but a full-stack operating system with 16 integrated modules.
+            - paragraph [ref=e499]: From KYC-verified citizen identity to GPS-tagged tree plantations, from artisan e-commerce to elderly care monitoring — MaaPura brings the entire 21st-century digital stack to the village level.
+          - generic [ref=e501]:
+            - generic [ref=e502]: "\""
+            - paragraph [ref=e503]: PURA — Providing Urban Amenities in Rural Areas. That was Dr. Kalam's dream. MaaPura is our attempt to build the digital spine of that dream.
+            - generic [ref=e504]:
+              - generic [ref=e505]: 🕊️
+              - generic [ref=e506]:
+                - generic [ref=e507]: Dr. APJ Abdul Kalam
+                - generic [ref=e508]: Inspiration · PURA Vision
+      - generic [ref=e509]:
+        - generic [ref=e512]:
+          - heading "Igniting Minds Organization" [level=2] [ref=e513]
+          - paragraph [ref=e514]: The non-profit foundation behind MaaPura
+        - generic [ref=e515]:
+          - generic [ref=e516]:
+            - generic [ref=e517]: 🏛️
+            - generic [ref=e518]:
+              - generic [ref=e519]: Igniting Minds Organization
+              - generic [ref=e520]: Section 8 NGO · FCRA · NGO Darpan · 80G Tax Benefit
+          - generic [ref=e521]:
+            - paragraph [ref=e522]: IMO is the non-profit foundation behind MaaPura — a team of technologists, rural development practitioners, and community leaders committed to bridging India's urban-rural digital divide.
+            - paragraph [ref=e523]:
+              - text: "Our approach is different: we do not build"
+              - emphasis [ref=e524]: for
+              - text: villages — we build
+              - emphasis [ref=e525]: with
+              - text: them. Every feature in MaaPura has been co-designed with gram panchayat leaders, Village Administrative Officers (VAOs), elderly care workers, and the artisans who power India's rural economy.
+            - generic [ref=e526]:
+              - generic [ref=e527]:
+                - generic [ref=e528]: 🤝
+                - generic [ref=e529]: Co-designed with communities
+              - generic [ref=e530]:
+                - generic [ref=e531]: 🔒
+                - generic [ref=e532]: Citizen-led, not government
+              - generic [ref=e533]:
+                - generic [ref=e534]: 💫
+                - generic [ref=e535]: Zero surveillance, zero ads
+      - generic [ref=e536]:
+        - generic [ref=e539]:
+          - heading "Platform at a Glance" [level=2] [ref=e540]
+          - paragraph [ref=e541]: What makes MaaPura unique
+        - generic [ref=e542]:
+          - generic [ref=e543]:
+            - generic [ref=e544]: "16"
+            - generic [ref=e545]: Integrated Modules
+          - generic [ref=e546]:
+            - generic [ref=e547]: 200+
+            - generic [ref=e548]: Government Schemes
+          - generic [ref=e549]:
+            - generic [ref=e550]: 85%
+            - generic [ref=e551]: Revenue to Artisans
+          - generic [ref=e552]:
+            - generic [ref=e553]: "8"
+            - generic [ref=e554]: LVI Pillars Tracked
+          - generic [ref=e555]:
+            - generic [ref=e556]: 48hr
+            - generic [ref=e557]: Doc Auto-Delete
+          - generic [ref=e558]:
+            - generic [ref=e559]: ∞
+            - generic [ref=e560]: Villages — No Limit
+      - generic [ref=e561]:
+        - generic [ref=e564]:
+          - heading "What We Stand For" [level=2] [ref=e565]
+          - paragraph [ref=e566]: Six principles that guide every feature we build
+        - generic [ref=e567]:
+          - generic [ref=e568]:
+            - generic [ref=e569]: 🔒
+            - generic [ref=e570]: Privacy-First
+            - generic [ref=e571]: Village-isolated data. DPDPA 2023 compliant. Every citizen's data stays within their village boundary.
+          - generic [ref=e572]:
+            - generic [ref=e573]: 🌍
+            - generic [ref=e574]: Inclusion
+            - generic [ref=e575]: Aadhaar-verified KYC ensures no fake accounts. Real citizens, real needs, real action — zero exclusion.
+          - generic [ref=e576]:
+            - generic [ref=e577]: 💚
+            - generic [ref=e578]: 85% to Artisans
+            - generic [ref=e579]: GramaShoppe ensures 85% of every purchase goes directly to the village artisan's bank account.
+          - generic [ref=e580]:
+            - generic [ref=e581]: 🤝
+            - generic [ref=e582]: NRV Connection
+            - generic [ref=e583]: NRVs across the world stay connected — health alerts, family events, remittances, village decisions.
+          - generic [ref=e584]:
+            - generic [ref=e585]: 📊
+            - generic [ref=e586]: Data-Driven
+            - generic [ref=e587]: Live Village Intelligence (LVI) score measures 8 pillars and auto-updates every 24 hours.
+          - generic [ref=e588]:
+            - generic [ref=e589]: 🌳
+            - generic [ref=e590]: Sustainability
+            - generic [ref=e591]: GPS-verified tree plantations, CO₂ offset tracking, water body management and IMD weather alerts.
+      - generic [ref=e592]:
+        - generic [ref=e595]:
+          - heading "Our Journey" [level=2] [ref=e596]
+          - paragraph [ref=e597]: From a vision to a live platform — the MaaPura story
+        - generic [ref=e600]:
+          - generic [ref=e601]:
+            - generic [ref=e603]: "21"
+            - generic [ref=e604]:
+              - generic [ref=e605]:
+                - generic [ref=e606]: "2021"
+                - generic [ref=e607]: Concept Born
+              - generic [ref=e608]: Dr. Kalam's PURA vision revisited — a digital VOS for every Indian village.
+          - generic [ref=e609]:
+            - generic [ref=e611]: "22"
+            - generic [ref=e612]:
+              - generic [ref=e613]:
+                - generic [ref=e614]: "2022"
+                - generic [ref=e615]: IMO Foundation
+              - generic [ref=e616]: Igniting Minds Organization registered. First pilot village scoped in AP/Telangana.
+          - generic [ref=e617]:
+            - generic [ref=e619]: "23"
+            - generic [ref=e620]:
+              - generic [ref=e621]:
+                - generic [ref=e622]: "2023"
+                - generic [ref=e623]: Core Platform
+              - generic [ref=e624]: KYC, Dashboard, Elderly Care, Grievances, Schemes — 8 core modules built.
+          - generic [ref=e625]:
+            - generic [ref=e627]: "24"
+            - generic [ref=e628]:
+              - generic [ref=e629]:
+                - generic [ref=e630]: "2024"
+                - generic [ref=e631]: GramaShoppe Launch
+              - generic [ref=e632]: Village artisan marketplace goes live. GI-tagged products, Razorpay integration.
+          - generic [ref=e633]:
+            - generic [ref=e635]: "25"
+            - generic [ref=e636]:
+              - generic [ref=e637]:
+                - generic [ref=e638]: "2025"
+                - generic [ref=e639]: Public Zone
+              - generic [ref=e640]: Donate, CSR, Pulse, GramaShoppe open to the world. NRV Portal launched.
+          - generic [ref=e641]:
+            - generic [ref=e643]: "26"
+            - generic [ref=e644]:
+              - generic [ref=e645]:
+                - generic [ref=e646]: "2026"
+                - generic [ref=e647]: Scale & Impact
+                - generic [ref=e648]: NOW
+              - generic [ref=e649]: 16 modules complete. Multi-state rollout. CSR & government partnerships live.
+      - generic [ref=e650]:
+        - generic [ref=e653]:
+          - heading "Get in Touch" [level=2] [ref=e654]
+          - paragraph [ref=e655]: Connect with the MaaPura team
+        - generic [ref=e656]:
+          - link "✉️ General mkr@ignitingminds.org" [ref=e657] [cursor=pointer]:
+            - /url: mailto:mkr@ignitingminds.org
+            - generic [ref=e658]: ✉️
+            - generic [ref=e659]:
+              - generic [ref=e660]: General
+              - generic [ref=e661]: mkr@ignitingminds.org
+          - link "🤝 CSR / ESG csr@maapura.org" [ref=e662] [cursor=pointer]:
+            - /url: mailto:csr@maapura.org
+            - generic [ref=e663]: 🤝
+            - generic [ref=e664]:
+              - generic [ref=e665]: CSR / ESG
+              - generic [ref=e666]: csr@maapura.org
+          - link "💻 Technical maapura.imo@gmail.com" [ref=e667] [cursor=pointer]:
+            - /url: mailto:maapura.imo@gmail.com
+            - generic [ref=e668]: 💻
+            - generic [ref=e669]:
+              - generic [ref=e670]: Technical
+              - generic [ref=e671]: maapura.imo@gmail.com
+      - generic [ref=e673]:
+        - generic [ref=e674]: 🌾
+        - heading "Ready to Explore MaaPura?" [level=3] [ref=e675]
+        - paragraph [ref=e676]: Visit the GramaShoppe, make a donation, or become a CSR partner. Every action helps a real village.
+        - generic [ref=e677]:
+          - link "Visit GramaShoppe" [ref=e678] [cursor=pointer]:
+            - /url: /shop
+          - link "Donate to a Village" [ref=e679] [cursor=pointer]:
+            - /url: /donate
+          - link "Explore Modules" [ref=e680] [cursor=pointer]:
+            - /url: /modules
+          - link "CSR Partner →" [ref=e681] [cursor=pointer]:
+            - /url: /csr
+    - contentinfo [ref=e682]:
+      - generic [ref=e684]:
+        - generic [ref=e685]:
+          - generic [ref=e686]:
+            - generic [ref=e688]:
+              - img [ref=e690]
+              - generic [ref=e698]:
+                - generic [ref=e699]: MaaPura
+                - generic [ref=e700]: The Village OS
+            - paragraph [ref=e701]: India's first Village Operating System — digitising 95+ villages across Telangana with KYC, health, economy, green, and governance modules.
+            - generic [ref=e702]:
+              - paragraph [ref=e703]: "\"If a country is to be corruption free and become a nation of beautiful minds, I strongly feel there are three key societal members who can make a difference.\""
+              - paragraph [ref=e704]: — Dr. A.P.J. Abdul Kalam
+            - paragraph [ref=e705]: An initiative of Igniting Minds Organisation
+          - generic [ref=e706]:
+            - heading "Quick Links" [level=3] [ref=e707]
+            - list [ref=e708]:
+              - listitem [ref=e709]:
+                - link "Home" [ref=e710] [cursor=pointer]:
+                  - /url: /
+                  - text: Home
+              - listitem [ref=e712]:
+                - link "About Us" [ref=e713] [cursor=pointer]:
+                  - /url: /about
+                  - text: About Us
+              - listitem [ref=e715]:
+                - link "Modules" [ref=e716] [cursor=pointer]:
+                  - /url: /modules
+                  - text: Modules
+              - listitem [ref=e718]:
+                - link "GramaShoppe" [ref=e719] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e721]:
+                - link "Donate" [ref=e722] [cursor=pointer]:
+                  - /url: /donate
+                  - text: Donate
+              - listitem [ref=e724]:
+                - link "Events" [ref=e725] [cursor=pointer]:
+                  - /url: /events
+                  - text: Events
+              - listitem [ref=e727]:
+                - link "CSR Partner" [ref=e728] [cursor=pointer]:
+                  - /url: /csr
+                  - text: CSR Partner
+              - listitem [ref=e730]:
+                - link "Pulse" [ref=e731] [cursor=pointer]:
+                  - /url: /pulse
+                  - text: Pulse
+          - generic [ref=e733]:
+            - heading "Modules" [level=3] [ref=e734]
+            - list [ref=e735]:
+              - listitem [ref=e736]:
+                - link "VillageKYC" [ref=e737] [cursor=pointer]:
+                  - /url: /modules
+                  - text: VillageKYC
+              - listitem [ref=e739]:
+                - link "HealthPlus" [ref=e740] [cursor=pointer]:
+                  - /url: /modules
+                  - text: HealthPlus
+              - listitem [ref=e742]:
+                - link "EconoRise" [ref=e743] [cursor=pointer]:
+                  - /url: /modules
+                  - text: EconoRise
+              - listitem [ref=e745]:
+                - link "GreenVillage" [ref=e746] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GreenVillage
+              - listitem [ref=e748]:
+                - link "GramaShoppe" [ref=e749] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e751]:
+                - link "GovConnect" [ref=e752] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GovConnect
+              - listitem [ref=e754]:
+                - link "SakhiNet" [ref=e755] [cursor=pointer]:
+                  - /url: /modules
+                  - text: SakhiNet
+          - generic [ref=e757]:
+            - heading "Connect" [level=3] [ref=e758]
+            - generic [ref=e759]:
+              - link "✉ hello@maapura.org" [ref=e760] [cursor=pointer]:
+                - /url: mailto:hello@maapura.org
+                - generic [ref=e761]: ✉
+                - text: hello@maapura.org
+              - link "🌐 maapura.org" [ref=e762] [cursor=pointer]:
+                - /url: https://maapura.org
+                - generic [ref=e763]: 🌐
+                - text: maapura.org
+              - generic [ref=e764]:
+                - generic [ref=e765]: 📍
+                - text: Hyderabad, Telangana
+            - heading "Follow Us" [level=3] [ref=e766]
+            - generic [ref=e767]:
+              - link "WhatsApp" [ref=e768] [cursor=pointer]:
+                - /url: https://wa.me/919000000000
+                - img [ref=e769]
+              - link "Instagram" [ref=e771] [cursor=pointer]:
+                - /url: https://instagram.com/maapura
+                - img [ref=e772]
+              - link "Twitter/X" [ref=e774] [cursor=pointer]:
+                - /url: https://twitter.com/maapura_org
+                - img [ref=e775]
+              - link "Facebook" [ref=e777] [cursor=pointer]:
+                - /url: https://facebook.com/maapura
+                - img [ref=e778]
+        - generic [ref=e780]:
+          - generic [ref=e781]:
+            - generic [ref=e782]: 🏛️
+            - text: 80G Tax Benefit
+          - generic [ref=e783]:
+            - generic [ref=e784]: 🌐
+            - text: NGO Darpan
+          - generic [ref=e785]:
+            - generic [ref=e786]: ✅
+            - text: Section 8
+          - generic [ref=e787]:
+            - generic [ref=e788]: 🇮🇳
+            - text: Regd. India
+          - generic [ref=e789]:
+            - generic [ref=e790]: 🌱
+            - text: 95+ Villages · 1.2 Lakh+ Lives
+        - generic [ref=e791]:
+          - link "Privacy Policy" [ref=e792] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=e793] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=e794] [cursor=pointer]:
+            - /url: /refund
+          - link "Cancellation Policy" [ref=e795] [cursor=pointer]:
+            - /url: /cancellation
+          - link "Shipping Policy" [ref=e796] [cursor=pointer]:
+            - /url: /shipping
+          - link "Contact Us" [ref=e797] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e798]:
+          - generic [ref=e799]: © 2026 Igniting Minds Organisation · All rights reserved
+          - generic [ref=e800]:
+            - link "Privacy Policy" [ref=e801] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Use" [ref=e802] [cursor=pointer]:
+              - /url: /terms
+            - generic [ref=e803]: ·
+            - generic [ref=e804]: maapura.org
+  - alert [ref=e213]: About MaaPura — Igniting Minds Organisation

@@ -1,0 +1,69 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: वसुधैव कुटुम्बकम्
+      - generic [ref=e9]:
+        - img [ref=e11]
+        - generic [ref=e19]:
+          - generic [ref=e20]: MaaPura
+          - generic [ref=e21]: The Village OS
+      - heading "Welcome back to your village." [level=1] [ref=e22]
+      - paragraph [ref=e23]: A private, KYC-verified digital community for the people of Bharat — by the people, for the people.
+      - generic [ref=e24]:
+        - generic [ref=e25]: “
+        - paragraph [ref=e26]: India lives in her villages. Real progress means lighting up every panchayat.
+        - paragraph [ref=e27]: — Dr. A.P.J. Abdul Kalam
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]: 95+
+          - generic [ref=e31]: Villages
+        - generic [ref=e32]:
+          - generic [ref=e33]: 1.2L+
+          - generic [ref=e34]: Citizens
+        - generic [ref=e35]:
+          - generic [ref=e36]: "16"
+          - generic [ref=e37]: Modules
+      - generic [ref=e38]:
+        - generic [ref=e39]: 🔒 Private
+        - generic [ref=e40]: ✓ KYC-Verified
+        - generic [ref=e41]: 🇮🇳 Made in Bharat
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]: Sign in with mobile
+        - heading "Enter your mobile" [level=2] [ref=e47]
+        - paragraph [ref=e48]: We will send a 6-digit verification code via SMS.
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]: Mobile Number
+          - generic [ref=e52]:
+            - generic [ref=e53]: 🇮🇳 +91
+            - textbox "Phone number" [active] [ref=e55]:
+              - /placeholder: 98765 43210
+          - button "Send OTP →" [disabled] [ref=e56]
+          - paragraph [ref=e57]:
+            - text: By continuing, you agree to our
+            - link "Terms" [ref=e58] [cursor=pointer]:
+              - /url: /about
+            - text: and
+            - link "Privacy Policy" [ref=e59] [cursor=pointer]:
+              - /url: /about
+            - text: .
+        - generic [ref=e62]: New to MaaPura?
+        - link "🌾 Find Your Village" [ref=e64] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e65]: 🌾
+          - text: Find Your Village
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]: ●
+          - text: Secure
+        - generic [ref=e69]:
+          - generic [ref=e70]: ●
+          - text: Private
+        - generic [ref=e71]:
+          - generic [ref=e72]: ●
+          - text: Verified
+      - paragraph [ref=e73]:
+        - text: Powered by Igniting Minds Organisation
+        - text: Inspired by Bharat Ratna Dr. A.P.J. Abdul Kalam
+  - alert [ref=e74]

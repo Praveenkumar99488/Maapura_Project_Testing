@@ -1,0 +1,459 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - link "MaaPura Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e16]:
+            - generic [ref=e17]: MaaPura
+            - generic [ref=e18]: The Village OS
+      - generic [ref=e19]:
+        - link "Home" [ref=e20] [cursor=pointer]:
+          - /url: /
+          - text: Home
+        - link "About" [ref=e22] [cursor=pointer]:
+          - /url: /about
+        - link "Modules" [ref=e23] [cursor=pointer]:
+          - /url: /modules
+        - link "GramaShoppe" [ref=e24] [cursor=pointer]:
+          - /url: /shop
+        - link "Donate" [ref=e25] [cursor=pointer]:
+          - /url: /donate
+        - link "Events" [ref=e26] [cursor=pointer]:
+          - /url: /events
+        - link "CSR" [ref=e27] [cursor=pointer]:
+          - /url: /csr
+        - link "Pulse" [ref=e28] [cursor=pointer]:
+          - /url: /pulse
+        - link "Find Village →" [ref=e30] [cursor=pointer]:
+          - /url: /login
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e36]: Viksit Bharat 2047 • Village OS
+        - heading "India can't reach $27 Trillion without its 6,50,000 villages." [level=1] [ref=e37]:
+          - text: India can't reach
+          - emphasis [ref=e38]: $27 Trillion
+          - text: without its
+          - emphasis [ref=e39]: 6,50,000 villages
+          - text: .
+        - paragraph [ref=e40]: MaaPura is India's first Village Operating System — a digital platform that connects every citizen, unlocks every government scheme, empowers every artisan, and monitors every elder. Built on Dr. Kalam's PURA vision. Aligned with SDGs, ESG, and BRSR. Powered by India's youth.
+        - generic [ref=e41]:
+          - button "Join the Mission →" [ref=e42] [cursor=pointer]
+          - link "Explore MaaPura" [ref=e43] [cursor=pointer]:
+            - /url: "#what"
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - heading "MaaPura Network — Live" [level=3] [ref=e48]
+          - generic [ref=e49]: "2026"
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: "3"
+            - generic [ref=e53]: Villages connected
+          - generic [ref=e54]:
+            - generic [ref=e55]: "242"
+            - generic [ref=e56]: Citizens registered
+          - generic [ref=e57]:
+            - generic [ref=e58]: "1"
+            - generic [ref=e59]: Trees planted
+          - generic [ref=e60]:
+            - generic [ref=e61]: "0"
+            - generic [ref=e62]: Artisans onboarded
+        - generic [ref=e63]: ↓
+        - generic [ref=e64]:
+          - generic [ref=e65]: MaaPura = The Bridge
+          - generic [ref=e66]: From $4.2T to $27T — villages must be connected
+    - generic [ref=e68]:
+      - generic [ref=e69]: The problem
+      - generic [ref=e70]:
+        - generic [ref=e71]: India spends $150 billion on social protections.
+        - text: Most of it never reaches the village.
+      - paragraph [ref=e72]: Six and a half lakh villages. No digital identity. No scheme tracking. No artisan marketplace. No community gathering platform. No blood donor registry. India's villages are invisible to the system — and the system is invisible to them.
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]: 💸
+          - heading "Schemes unclaimed" [level=3] [ref=e76]
+          - paragraph [ref=e77]: PM-KISAN, Rythu Bandhu, Ayushman Bharat, PMMVY — 200+ schemes exist. Most families don't know they're eligible.
+          - generic [ref=e78]: 0 /year unclaimed
+        - generic [ref=e79]:
+          - generic [ref=e80]: 🧓
+          - heading "Elderly alone" [level=3] [ref=e81]
+          - paragraph [ref=e82]: Children migrated to cities. 40%+ village elders live alone. Nobody monitors their health. Nobody checks if they ate today.
+          - generic [ref=e83]: 0% elders alone
+        - generic [ref=e84]:
+          - generic [ref=e85]: 🩸
+          - heading "Blood groups unknown" [level=3] [ref=e86]
+          - paragraph [ref=e87]: 60–70% of rural citizens don't know their blood group. In emergencies, the golden hour is lost searching for donors.
+          - generic [ref=e88]: 5% blood unknown
+        - generic [ref=e89]:
+          - generic [ref=e90]: 🧵
+          - heading "Artisans exploited" [level=3] [ref=e91]
+          - paragraph [ref=e92]: Weavers earn 15–20% of the final sale price. Middlemen take 80%. A ₹5,000 saree earns the weaver ₹800.
+          - generic [ref=e93]: 80% lost to middlemen
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]: What is MaaPura
+        - generic [ref=e98]:
+          - generic [ref=e99]: Maa + PURA.
+          - generic [ref=e100]: A mother's love meets
+          - text: Kalam's vision.
+        - paragraph [ref=e101]:
+          - strong [ref=e102]: Maa
+          - text: = Mother (the heart of every village).
+          - strong [ref=e103]: PURA
+          - text: = Providing Urban Amenities in Rural Areas (Dr. A.P.J. Abdul Kalam's vision, 2003).
+        - paragraph [ref=e104]: MaaPura is a digital platform with 16 integrated modules — covering governance, economy, health, education, culture, and community. One app. Every citizen visible. Every scheme matched. Every artisan empowered. Every elder monitored. Every village alive.
+        - generic [ref=e105]:
+          - heading "Dr. Kalam's PURA Vision (2003)" [level=4] [ref=e106]
+          - paragraph [ref=e107]: "\"Providing Urban Amenities in Rural Areas will bridge the rural-urban divide. When villages have physical, electronic, knowledge, and economic connectivity — India will transform.\""
+          - generic [ref=e108]: — Dr. A.P.J. Abdul Kalam, Wings of Fire
+          - paragraph [ref=e109]: "MaaPura delivers all 4 connectivities: Physical (facility map), Electronic (digital platform), Knowledge (Grama Guru), Economic (GramaShoppe)"
+      - generic [ref=e110]:
+        - generic [ref=e111]: 16 Modules • 47 Screens • 1 Village OS
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e114]: 👤
+            - generic [ref=e115]: Citizen KYC
+          - generic [ref=e116]:
+            - generic [ref=e117]: 🧓
+            - generic [ref=e118]: Elderly Care
+          - generic [ref=e119]:
+            - generic [ref=e120]: 🩸
+            - generic [ref=e121]: Blood Registry
+          - generic [ref=e122]:
+            - generic [ref=e123]: 📜
+            - generic [ref=e124]: Scheme Match
+          - generic [ref=e125]:
+            - generic [ref=e126]: 👪
+            - generic [ref=e127]: Family Tree
+          - generic [ref=e128]:
+            - generic [ref=e129]: ✈️
+            - generic [ref=e130]: NRV Portal
+          - generic [ref=e131]:
+            - generic [ref=e132]: 🛒
+            - generic [ref=e133]: GramaShoppe
+          - generic [ref=e134]:
+            - generic [ref=e135]: 💰
+            - generic [ref=e136]: GramaDaan
+          - generic [ref=e137]:
+            - generic [ref=e138]: 🤝
+            - generic [ref=e139]: GramaPartner
+          - generic [ref=e140]:
+            - generic [ref=e141]: 🎓
+            - generic [ref=e142]: Grama Guru
+          - generic [ref=e143]:
+            - generic [ref=e144]: 🎵
+            - generic [ref=e145]: Sangamam
+          - generic [ref=e146]:
+            - generic [ref=e147]: 📰
+            - generic [ref=e148]: MaaPura Pulse
+          - generic [ref=e149]:
+            - generic [ref=e150]: 🗺️
+            - generic [ref=e151]: Facility Map
+          - generic [ref=e152]:
+            - generic [ref=e153]: 🌾
+            - generic [ref=e154]: Farmer Corner
+          - generic [ref=e155]:
+            - generic [ref=e156]: 🏆
+            - generic [ref=e157]: Leadership
+          - generic [ref=e158]:
+            - generic [ref=e159]: 📅
+            - generic [ref=e160]: Events
+    - generic [ref=e162]:
+      - generic [ref=e163]: Why MaaPura
+      - generic [ref=e164]:
+        - generic [ref=e165]: The answer to six
+        - text: national imperatives.
+      - paragraph [ref=e166]: MaaPura isn't just an app. It's the village-level execution engine for India's biggest challenges.
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - generic [ref=e169]: Viksit Bharat 2047
+          - heading "$27 Trillion needs village-level GDP" [level=3] [ref=e170]
+          - paragraph [ref=e171]: India can't reach $27T with 65% of its population excluded from the digital economy. MaaPura brings GramaShoppe (village commerce), GramaPartner (CSR), and scheme matching — unlocking village-level economic participation.
+          - generic [ref=e172]: ₹0unlocked per village/year
+        - generic [ref=e173]:
+          - generic [ref=e174]: SDG Alignment
+          - heading "7 Sustainable Development Goals delivered" [level=3] [ref=e175]
+          - paragraph [ref=e176]: SDG 1 (No Poverty), SDG 3 (Health), SDG 6 (Water), SDG 11 (Communities), SDG 13 (Climate), SDG 15 (Life on Land), SDG 17 (Partnerships). One platform, seven global goals.
+          - generic [ref=e177]: 7 SDGsdirect alignment
+        - generic [ref=e178]:
+          - generic [ref=e179]: ESG + BRSR
+          - heading "GPS-verified impact for corporates" [level=3] [ref=e180]
+          - paragraph [ref=e181]: GramaPartner provides CSR partners with real-time, GPS-verified social impact dashboards. Every tree, every beneficiary, every rupee — tracked and reported. BRSR-ready. Schedule VII aligned.
+          - generic [ref=e182]: 8CSR projects live
+        - generic [ref=e183]:
+          - generic [ref=e184]: Upskilling
+          - 'heading "Grama Guru: retired professionals teach" [level=3] [ref=e185]'
+          - paragraph [ref=e186]: 14,000+ retired teachers, bank managers, engineers, and doctors in every district. Their knowledge doesn't retire when they do. MaaPura gives them an audience and a purpose.
+          - generic [ref=e187]: 12gurus onboarded
+        - generic [ref=e188]:
+          - generic [ref=e189]: Righteousness
+          - heading "Pancha Bhutas + Vasudhaiva Kutumbakam" [level=3] [ref=e190]
+          - paragraph [ref=e191]: Rooted in Vedic environmental philosophy. Earth, Water, Fire, Air, Space — the five elements that sustain life. The whole world is one family. MaaPura brings this ancient wisdom to digital governance.
+          - generic [ref=e192]: वसुधैव कुटुम्बकम्
+        - generic [ref=e193]:
+          - generic [ref=e194]: Women Empowerment
+          - heading "+18–30% GDP boost through women" [level=3] [ref=e195]
+          - paragraph [ref=e196]: MaaPura's MaaPura Pulse monitors elderly mothers. Sangamam empowers women's gatherings. GramaShoppe gives women artisans direct market access. Walk With Amma celebrates motherhood.
+          - generic [ref=e197]: 85%to the woman maker
+    - generic [ref=e199]:
+      - generic [ref=e200]: Viksit Bharat 2047
+      - generic [ref=e201]:
+        - generic [ref=e202]: India's GDP trajectory —
+        - text: and where MaaPura fits.
+      - paragraph [ref=e203]: India needs 8–9% sustained CAGR. That's impossible without its 650,000 villages participating in the digital economy.
+      - generic [ref=e206]:
+        - generic [ref=e207]:
+          - generic [ref=e208]: ✓
+          - generic [ref=e209]: "2024"
+          - generic [ref=e210]: $4.2T
+          - generic [ref=e211]: India today. Growth ≠ equitable development.
+        - generic [ref=e212]:
+          - generic [ref=e213]: ●
+          - generic [ref=e214]: "2026"
+          - generic [ref=e215]: "3"
+          - generic [ref=e216]: villages connected. Proof of concept. First GramaShoppe sales.
+        - generic [ref=e217]:
+          - generic [ref=e218]: ○
+          - generic [ref=e219]: "2027"
+          - generic [ref=e220]: $5T
+          - generic [ref=e221]: 5,000 villages. Multi-state expansion. CSR partnerships live.
+        - generic [ref=e222]:
+          - generic [ref=e223]: ○
+          - generic [ref=e224]: "2035"
+          - generic [ref=e225]: $15T
+          - generic [ref=e226]: 100,000 villages. Village GDP contribution visible. Kalam's PURA realized.
+        - generic [ref=e227]:
+          - generic [ref=e228]: ★
+          - generic [ref=e229]: "2047"
+          - generic [ref=e230]: $27T
+          - generic [ref=e231]: 650,000 villages connected. Viksit Bharat achieved. Every life visible.
+    - generic [ref=e233]:
+      - generic [ref=e234]:
+        - generic [ref=e235]: Global Alignment
+        - generic [ref=e236]:
+          - generic [ref=e237]: SDGs. ESG. BRSR.
+          - text: MaaPura speaks the global language.
+      - generic [ref=e238]:
+        - generic [ref=e239]:
+          - generic [ref=e240]: "1"
+          - generic [ref=e241]: No Poverty
+        - generic [ref=e242]:
+          - generic [ref=e243]: "3"
+          - generic [ref=e244]: Good Health
+        - generic [ref=e245]:
+          - generic [ref=e246]: "6"
+          - generic [ref=e247]: Clean Water
+        - generic [ref=e248]:
+          - generic [ref=e249]: "11"
+          - generic [ref=e250]: Communities
+        - generic [ref=e251]:
+          - generic [ref=e252]: "13"
+          - generic [ref=e253]: Climate Action
+        - generic [ref=e254]:
+          - generic [ref=e255]: "15"
+          - generic [ref=e256]: Life on Land
+        - generic [ref=e257]:
+          - generic [ref=e258]: "17"
+          - generic [ref=e259]: Partnerships
+      - generic [ref=e260]:
+        - generic [ref=e261]:
+          - generic [ref=e262]: 📊
+          - heading "ESG Reporting" [level=3] [ref=e263]
+          - paragraph [ref=e264]: Real-time Environmental, Social, and Governance data from every village. Tree count, water bodies, citizen impact, governance metrics — all API-accessible for corporate ESG reports.
+        - generic [ref=e265]:
+          - generic [ref=e266]: 📋
+          - heading "BRSR Compliance" [level=3] [ref=e267]
+          - paragraph [ref=e268]: SEBI's Business Responsibility and Sustainability Reporting mandates CSR impact data. MaaPura's GramaPartner dashboard provides GPS-verified, audit-ready BRSR data to corporate partners.
+        - generic [ref=e269]:
+          - generic [ref=e270]: 🌐
+          - heading "UNFCCC COP Observer" [level=3] [ref=e271]
+          - paragraph [ref=e272]: Igniting Minds Organisation holds Observer credentials at UNFCCC COP29 (Baku) and UNCCD COP16. MaaPura's impact data is presented at global climate forums.
+    - generic [ref=e274]:
+      - heading "India has 600 million people under 25. Are you one of them?" [level=2] [ref=e275]:
+        - generic [ref=e276]: India has 600 million people under 25.
+        - text: Are you one of them?
+      - paragraph [ref=e277]: "At Infosys, you're Employee #47,382. At MaaPura, you're the person who brought digital governance to Pochampally. Which one do you tell your grandchildren about?"
+      - generic [ref=e278]:
+        - generic [ref=e279]:
+          - generic [ref=e280]: "3"
+          - generic [ref=e281]: Villages connected
+        - generic [ref=e282]:
+          - generic [ref=e283]: "30"
+          - generic [ref=e284]: Interns needed now
+        - generic [ref=e285]:
+          - generic [ref=e286]: ₹15–20K
+          - generic [ref=e287]: Monthly stipend
+        - generic [ref=e288]:
+          - generic [ref=e289]: "6"
+          - generic [ref=e290]: Month commitment
+      - link "I Want to Join →" [ref=e291] [cursor=pointer]:
+        - /url: mailto:eic@ignitingminds.org?subject=I%20want%20to%20join%20MaaPura
+      - generic [ref=e292]:
+        - generic [ref=e293]: Field Interns
+        - generic [ref=e294]: QA Testers
+        - generic [ref=e295]: Content Creators
+        - generic [ref=e296]: Video Creators
+        - generic [ref=e297]: SEO Specialists
+        - generic [ref=e298]: Campus Ambassadors
+      - paragraph [ref=e299]: “Don't wait for change. Become the force.”
+      - generic [ref=e300]:
+        - generic [ref=e301]:
+          - generic [ref=e302]: "3"
+          - generic [ref=e303]: Villages live
+        - generic [ref=e304]:
+          - generic [ref=e305]: "242"
+          - generic [ref=e306]: Citizens
+        - generic [ref=e307]:
+          - generic [ref=e308]: "1"
+          - generic [ref=e309]: Trees
+        - generic [ref=e310]:
+          - generic [ref=e311]: "33"
+          - generic [ref=e312]: Countries (NRV)
+    - contentinfo [ref=e313]:
+      - generic [ref=e315]:
+        - generic [ref=e316]:
+          - generic [ref=e317]:
+            - generic [ref=e319]:
+              - img [ref=e321]
+              - generic [ref=e329]:
+                - generic [ref=e330]: MaaPura
+                - generic [ref=e331]: The Village OS
+            - paragraph [ref=e332]: India's first Village Operating System — digitising 95+ villages across Telangana with KYC, health, economy, green, and governance modules.
+            - generic [ref=e333]:
+              - paragraph [ref=e334]: "\"If a country is to be corruption free and become a nation of beautiful minds, I strongly feel there are three key societal members who can make a difference.\""
+              - paragraph [ref=e335]: — Dr. A.P.J. Abdul Kalam
+            - paragraph [ref=e336]: An initiative of Igniting Minds Organisation
+          - generic [ref=e337]:
+            - heading "Quick Links" [level=3] [ref=e338]
+            - list [ref=e339]:
+              - listitem [ref=e340]:
+                - link "Home" [ref=e341] [cursor=pointer]:
+                  - /url: /
+                  - text: Home
+              - listitem [ref=e343]:
+                - link "About Us" [ref=e344] [cursor=pointer]:
+                  - /url: /about
+                  - text: About Us
+              - listitem [ref=e346]:
+                - link "Modules" [ref=e347] [cursor=pointer]:
+                  - /url: /modules
+                  - text: Modules
+              - listitem [ref=e349]:
+                - link "GramaShoppe" [ref=e350] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e352]:
+                - link "Donate" [ref=e353] [cursor=pointer]:
+                  - /url: /donate
+                  - text: Donate
+              - listitem [ref=e355]:
+                - link "Events" [ref=e356] [cursor=pointer]:
+                  - /url: /events
+                  - text: Events
+              - listitem [ref=e358]:
+                - link "CSR Partner" [ref=e359] [cursor=pointer]:
+                  - /url: /csr
+                  - text: CSR Partner
+              - listitem [ref=e361]:
+                - link "Pulse" [ref=e362] [cursor=pointer]:
+                  - /url: /pulse
+                  - text: Pulse
+          - generic [ref=e364]:
+            - heading "Modules" [level=3] [ref=e365]
+            - list [ref=e366]:
+              - listitem [ref=e367]:
+                - link "VillageKYC" [ref=e368] [cursor=pointer]:
+                  - /url: /modules
+                  - text: VillageKYC
+              - listitem [ref=e370]:
+                - link "HealthPlus" [ref=e371] [cursor=pointer]:
+                  - /url: /modules
+                  - text: HealthPlus
+              - listitem [ref=e373]:
+                - link "EconoRise" [ref=e374] [cursor=pointer]:
+                  - /url: /modules
+                  - text: EconoRise
+              - listitem [ref=e376]:
+                - link "GreenVillage" [ref=e377] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GreenVillage
+              - listitem [ref=e379]:
+                - link "GramaShoppe" [ref=e380] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e382]:
+                - link "GovConnect" [ref=e383] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GovConnect
+              - listitem [ref=e385]:
+                - link "SakhiNet" [ref=e386] [cursor=pointer]:
+                  - /url: /modules
+                  - text: SakhiNet
+          - generic [ref=e388]:
+            - heading "Connect" [level=3] [ref=e389]
+            - generic [ref=e390]:
+              - link "✉ hello@maapura.org" [ref=e391] [cursor=pointer]:
+                - /url: mailto:hello@maapura.org
+                - generic [ref=e392]: ✉
+                - text: hello@maapura.org
+              - link "🌐 maapura.org" [ref=e393] [cursor=pointer]:
+                - /url: https://maapura.org
+                - generic [ref=e394]: 🌐
+                - text: maapura.org
+              - generic [ref=e395]:
+                - generic [ref=e396]: 📍
+                - text: Hyderabad, Telangana
+            - heading "Follow Us" [level=3] [ref=e397]
+            - generic [ref=e398]:
+              - link "WhatsApp" [ref=e399] [cursor=pointer]:
+                - /url: https://wa.me/919000000000
+                - img [ref=e400]
+              - link "Instagram" [ref=e402] [cursor=pointer]:
+                - /url: https://instagram.com/maapura
+                - img [ref=e403]
+              - link "Twitter/X" [ref=e405] [cursor=pointer]:
+                - /url: https://twitter.com/maapura_org
+                - img [ref=e406]
+              - link "Facebook" [ref=e408] [cursor=pointer]:
+                - /url: https://facebook.com/maapura
+                - img [ref=e409]
+        - generic [ref=e411]:
+          - generic [ref=e412]:
+            - generic [ref=e413]: 🏛️
+            - text: 80G Tax Benefit
+          - generic [ref=e414]:
+            - generic [ref=e415]: 🌐
+            - text: NGO Darpan
+          - generic [ref=e416]:
+            - generic [ref=e417]: ✅
+            - text: Section 8
+          - generic [ref=e418]:
+            - generic [ref=e419]: 🇮🇳
+            - text: Regd. India
+          - generic [ref=e420]:
+            - generic [ref=e421]: 🌱
+            - text: 95+ Villages · 1.2 Lakh+ Lives
+        - generic [ref=e422]:
+          - link "Privacy Policy" [ref=e423] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=e424] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=e425] [cursor=pointer]:
+            - /url: /refund
+          - link "Cancellation Policy" [ref=e426] [cursor=pointer]:
+            - /url: /cancellation
+          - link "Shipping Policy" [ref=e427] [cursor=pointer]:
+            - /url: /shipping
+          - link "Contact Us" [ref=e428] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e429]:
+          - generic [ref=e430]: © 2026 Igniting Minds Organisation · All rights reserved
+          - generic [ref=e431]:
+            - link "Privacy Policy" [ref=e432] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Use" [ref=e433] [cursor=pointer]:
+              - /url: /terms
+            - generic [ref=e434]: ·
+            - generic [ref=e435]: maapura.org
+  - alert [ref=e436]

@@ -1,0 +1,466 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e1135]:
+    - navigation [ref=e1136]:
+      - link "MaaPura Home" [ref=e1138] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e1139]:
+          - img [ref=e1141]
+          - generic [ref=e1149]:
+            - generic [ref=e1150]: MaaPura
+            - generic [ref=e1151]: The Village OS
+      - generic [ref=e1152]:
+        - link "Home" [ref=e1153] [cursor=pointer]:
+          - /url: /
+        - link "About" [ref=e1154] [cursor=pointer]:
+          - /url: /about
+        - link "Modules" [ref=e1155] [cursor=pointer]:
+          - /url: /modules
+        - link "GramaShoppe" [ref=e1156] [cursor=pointer]:
+          - /url: /shop
+        - link "Donate" [ref=e1157] [cursor=pointer]:
+          - /url: /donate
+        - link "Events" [ref=e1158] [cursor=pointer]:
+          - /url: /events
+        - link "CSR" [ref=e1159] [cursor=pointer]:
+          - /url: /csr
+        - link "Pulse" [ref=e1160] [cursor=pointer]:
+          - /url: /pulse
+          - text: Pulse
+        - link "Find Village →" [ref=e1163] [cursor=pointer]:
+          - /url: /login
+    - generic [ref=e1165]:
+      - generic [ref=e1166]: ⚡ LIVE VILLAGE INTELLIGENCE
+      - heading "MaaPura Pulse" [level=1] [ref=e1168]
+      - paragraph [ref=e1169]: Real-time alerts, scheme updates, weather, and success stories from India's villages
+      - button "Filter by village… ▼" [ref=e1171] [cursor=pointer]:
+        - generic [ref=e1172]: Filter by village…
+        - generic [ref=e1173]: ▼
+      - generic [ref=e1174]:
+        - generic [ref=e1175]:
+          - generic [ref=e1176]: —
+          - generic [ref=e1177]: Cards Today
+        - generic [ref=e1178]:
+          - generic [ref=e1179]: "4"
+          - generic [ref=e1180]: Active Villages
+        - generic [ref=e1181]:
+          - generic [ref=e1182]: "10"
+          - generic [ref=e1183]: Categories
+        - generic [ref=e1184]:
+          - generic [ref=e1185]: "16"
+          - generic [ref=e1186]: Live Updates
+    - generic [ref=e1188]:
+      - button "తె" [ref=e1189] [cursor=pointer]
+      - button "All (16)" [ref=e1191] [cursor=pointer]
+      - button "⛅ Weather & Agri 5" [ref=e1192] [cursor=pointer]:
+        - generic [ref=e1193]: ⛅
+        - text: Weather & Agri
+        - generic [ref=e1194]: "5"
+      - button "💰 Scheme Alert 1" [ref=e1195] [cursor=pointer]:
+        - generic [ref=e1196]: 💰
+        - text: Scheme Alert
+        - generic [ref=e1197]: "1"
+      - button "🌳 Green & Water 1" [ref=e1198] [cursor=pointer]:
+        - generic [ref=e1199]: 🌳
+        - text: Green & Water
+        - generic [ref=e1200]: "1"
+      - button "🛒 GramaShoppe 1" [ref=e1201] [cursor=pointer]:
+        - generic [ref=e1202]: 🛒
+        - text: GramaShoppe
+        - generic [ref=e1203]: "1"
+      - button "⭐ Success Story 1" [ref=e1204] [cursor=pointer]:
+        - generic [ref=e1205]: ⭐
+        - text: Success Story
+        - generic [ref=e1206]: "1"
+      - button "🏆 Village Rank 1" [ref=e1207] [cursor=pointer]:
+        - generic [ref=e1208]: 🏆
+        - text: Village Rank
+        - generic [ref=e1209]: "1"
+      - button "💡 Learning Tip 3" [ref=e1210] [cursor=pointer]:
+        - generic [ref=e1211]: 💡
+        - text: Learning Tip
+        - generic [ref=e1212]: "3"
+      - button "🌅 Motivation 1" [ref=e1213] [cursor=pointer]:
+        - generic [ref=e1214]: 🌅
+        - text: Motivation
+        - generic [ref=e1215]: "1"
+      - button "🕉 Panchang 1" [ref=e1216] [cursor=pointer]:
+        - generic [ref=e1217]: 🕉
+        - text: Panchang
+        - generic [ref=e1218]: "1"
+      - button "💼 Jobs & Skills 1" [ref=e1219] [cursor=pointer]:
+        - generic [ref=e1220]: 💼
+        - text: Jobs & Skills
+        - generic [ref=e1221]: "1"
+    - generic [ref=e1222]:
+      - generic [ref=e1223]:
+        - generic [ref=e1225]:
+          - generic [ref=e1226]:
+            - generic [ref=e1227]:
+              - generic [ref=e1228]: 💰
+              - generic [ref=e1229]: Scheme Alert
+            - generic [ref=e1230]: URGENT
+          - heading "PM-KISAN Installment — ₹2,000 Released" [level=3] [ref=e1232]
+          - paragraph [ref=e1233]: Eligible farmers in Kondapalli can receive the ₹2,000 PM-KISAN installment. Some haven't linked their Aadhaar yet — visit the Gram Panchayat or click below. ₹6,000/year benefit.
+          - paragraph [ref=e1234]: ⏳ Expires 6 Jul
+          - generic [ref=e1235]:
+            - link "Check Schemes →" [ref=e1236] [cursor=pointer]:
+              - /url: /dashboard/schemes
+            - generic [ref=e1237]:
+              - generic [ref=e1238]: 👁 8
+              - button "📲" [ref=e1239] [cursor=pointer]
+        - generic [ref=e1241]:
+          - generic [ref=e1242]:
+            - generic [ref=e1243]:
+              - generic [ref=e1244]: ⭐
+              - generic [ref=e1245]: Success Story
+            - generic [ref=e1246]: HIGH
+          - heading "A Village Artisan Earned ₹14,500 This Week on GramaShoppe" [level=3] [ref=e1248]
+          - paragraph [ref=e1249]: An artisan from Kondapalli sold handloom products online this week — earning ₹14,500. 85% of every sale goes directly to the maker's bank account.
+          - generic [ref=e1250]:
+            - link "Visit Shop →" [ref=e1251] [cursor=pointer]:
+              - /url: /shop
+            - generic [ref=e1252]:
+              - generic [ref=e1253]: 👁 6
+              - button "📲" [ref=e1254] [cursor=pointer]
+        - generic [ref=e1256]:
+          - generic [ref=e1257]:
+            - generic [ref=e1258]:
+              - generic [ref=e1259]: ⛅
+              - generic [ref=e1260]: Weather & Agri
+            - generic [ref=e1261]: MEDIUM
+          - 'heading "Weather Alert (Ieej): farming calendar" [level=3] [ref=e1263]'
+          - paragraph [ref=e1264]: Kharif sowing window open — check soil moisture
+          - paragraph [ref=e1265]: ⏳ Expires 12 Jun
+          - generic [ref=e1266]:
+            - link "View Forecast →" [ref=e1267] [cursor=pointer]:
+              - /url: https://mausam.imd.gov.in/
+            - button "📲" [ref=e1269] [cursor=pointer]
+        - generic [ref=e1271]:
+          - generic [ref=e1272]:
+            - generic [ref=e1273]:
+              - generic [ref=e1274]: ⛅
+              - generic [ref=e1275]: Weather & Agri
+            - generic [ref=e1276]: MEDIUM
+          - 'heading "Weather Alert (Tanagala): farming calendar" [level=3] [ref=e1278]'
+          - paragraph [ref=e1279]: Kharif sowing window open — check soil moisture
+          - paragraph [ref=e1280]: ⏳ Expires 12 Jun
+          - generic [ref=e1281]:
+            - link "View Forecast →" [ref=e1282] [cursor=pointer]:
+              - /url: https://mausam.imd.gov.in/
+            - button "📲" [ref=e1284] [cursor=pointer]
+        - generic [ref=e1286]:
+          - generic [ref=e1287]:
+            - generic [ref=e1288]:
+              - generic [ref=e1289]: ⛅
+              - generic [ref=e1290]: Weather & Agri
+            - generic [ref=e1291]: MEDIUM
+          - 'heading "Weather Alert (Tanagala): farming calendar" [level=3] [ref=e1293]'
+          - paragraph [ref=e1294]: Kharif sowing window open — check soil moisture
+          - paragraph [ref=e1295]: ⏳ Expires 12 Jun
+          - generic [ref=e1296]:
+            - link "View Forecast →" [ref=e1297] [cursor=pointer]:
+              - /url: https://mausam.imd.gov.in/
+            - button "📲" [ref=e1299] [cursor=pointer]
+        - generic [ref=e1301]:
+          - generic [ref=e1302]:
+            - generic [ref=e1303]:
+              - generic [ref=e1304]: ⛅
+              - generic [ref=e1305]: Weather & Agri
+            - generic [ref=e1306]: MEDIUM
+          - 'heading "Weather Alert (Kondapalli): farming calendar" [level=3] [ref=e1308]'
+          - paragraph [ref=e1309]: Kharif sowing window open — check soil moisture
+          - paragraph [ref=e1310]: ⏳ Expires 12 Jun
+          - generic [ref=e1311]:
+            - link "View Forecast →" [ref=e1312] [cursor=pointer]:
+              - /url: https://mausam.imd.gov.in/
+            - button "📲" [ref=e1314] [cursor=pointer]
+        - generic [ref=e1316]:
+          - generic [ref=e1317]:
+            - generic [ref=e1318]:
+              - generic [ref=e1319]: 🏆
+              - generic [ref=e1320]: Village Rank
+            - generic [ref=e1321]: MEDIUM
+          - 'heading "Kondapalli LVI: 4" [level=3] [ref=e1323]'
+          - paragraph [ref=e1324]: Living Vitality Index is 4. Score updates weekly. Keep planting trees, registering families, and applying schemes to climb higher.
+          - paragraph [ref=e1325]: ⏳ Expires 15 Jun
+          - generic [ref=e1326]:
+            - link "View Dashboard →" [ref=e1327] [cursor=pointer]:
+              - /url: /dashboard
+            - generic [ref=e1328]:
+              - generic [ref=e1329]: 👁 6
+              - button "📲" [ref=e1330] [cursor=pointer]
+        - generic [ref=e1332]:
+          - generic [ref=e1333]:
+            - generic [ref=e1334]:
+              - generic [ref=e1335]: 🌳
+              - generic [ref=e1336]: Green & Water
+            - generic [ref=e1337]: MEDIUM
+          - heading "500 Trees Planted — 91% Survival After 21 Days" [level=3] [ref=e1339]
+          - paragraph [ref=e1340]: "A tree drive planted 500 saplings 21 days ago. GPS-verified survival: 455 trees (91%). CO₂ offset ≈ 2.3 tonnes/year. Green Score improved by 4 points."
+          - generic [ref=e1341]:
+            - link "Green Report →" [ref=e1342] [cursor=pointer]:
+              - /url: /dashboard/green
+            - generic [ref=e1343]:
+              - generic [ref=e1344]: 👁 8
+              - button "📲" [ref=e1345] [cursor=pointer]
+        - generic [ref=e1347]:
+          - generic [ref=e1348]:
+            - generic [ref=e1349]:
+              - generic [ref=e1350]: 💼
+              - generic [ref=e1351]: Jobs & Skills
+            - generic [ref=e1352]: MEDIUM
+          - heading "4 New Job Openings Near Your Village" [level=3] [ref=e1354]
+          - paragraph [ref=e1355]: Electrician (₹18,000/mo), Data Entry – WFH (₹14,000/mo), Delivery Executive (₹16,000/mo), ITI Welder (₹22,000/mo). Apply via the Rozgar portal.
+          - paragraph [ref=e1356]: ⏳ Expires 26 Jun
+          - generic [ref=e1357]:
+            - link "View Jobs →" [ref=e1358] [cursor=pointer]:
+              - /url: /dashboard/pulse
+            - button "📲" [ref=e1360] [cursor=pointer]
+        - generic [ref=e1362]:
+          - generic [ref=e1363]:
+            - generic [ref=e1364]:
+              - generic [ref=e1365]: ⛅
+              - generic [ref=e1366]: Weather & Agri
+            - generic [ref=e1367]: MEDIUM
+          - 'heading "Weather: Warm & Dry — Protect Crops" [level=3] [ref=e1369]'
+          - paragraph [ref=e1370]: Temperatures rising over the next 3 days. Water saplings before 8 AM, avoid spraying pesticides at midday, and monitor drip-irrigation zones.
+          - generic [ref=e1371]:
+            - link "7-Day Forecast →" [ref=e1372] [cursor=pointer]:
+              - /url: /dashboard/green
+            - button "📲" [ref=e1374] [cursor=pointer]
+        - generic [ref=e1376]:
+          - generic [ref=e1378]:
+            - generic [ref=e1379]: 💡
+            - generic [ref=e1380]: Learning Tip
+          - heading "Did you know? Every farmer can claim ₹6,000/year" [level=3] [ref=e1381]
+          - paragraph [ref=e1382]: PM-KISAN gives ₹6,000/year in 3 installments to small + marginal farmers. If your land is under 2 hectares, you qualify. Apply once, get paid every year.
+          - paragraph [ref=e1383]: ⏳ Expires 12 Jun
+          - generic [ref=e1384]:
+            - link "Learn more →" [ref=e1385] [cursor=pointer]:
+              - /url: /dashboard/pulse
+            - button "📲" [ref=e1387] [cursor=pointer]
+        - generic [ref=e1389]:
+          - generic [ref=e1391]:
+            - generic [ref=e1392]: 💡
+            - generic [ref=e1393]: Learning Tip
+          - heading "Did you know? Every farmer can claim ₹6,000/year" [level=3] [ref=e1394]
+          - paragraph [ref=e1395]: PM-KISAN gives ₹6,000/year in 3 installments to small + marginal farmers. If your land is under 2 hectares, you qualify. Apply once, get paid every year.
+          - paragraph [ref=e1396]: ⏳ Expires 12 Jun
+          - generic [ref=e1397]:
+            - link "Learn more →" [ref=e1398] [cursor=pointer]:
+              - /url: /dashboard/pulse
+            - button "📲" [ref=e1400] [cursor=pointer]
+        - generic [ref=e1402]:
+          - generic [ref=e1404]:
+            - generic [ref=e1405]: 💡
+            - generic [ref=e1406]: Learning Tip
+          - heading "Did you know? Every farmer can claim ₹6,000/year" [level=3] [ref=e1407]
+          - paragraph [ref=e1408]: PM-KISAN gives ₹6,000/year in 3 installments to small + marginal farmers. If your land is under 2 hectares, you qualify. Apply once, get paid every year.
+          - paragraph [ref=e1409]: ⏳ Expires 12 Jun
+          - generic [ref=e1410]:
+            - link "Learn more →" [ref=e1411] [cursor=pointer]:
+              - /url: /dashboard/pulse
+            - button "📲" [ref=e1413] [cursor=pointer]
+        - generic [ref=e1415]:
+          - generic [ref=e1417]:
+            - generic [ref=e1418]: 🛒
+            - generic [ref=e1419]: GramaShoppe
+          - heading "New Handloom Designs Listed on GramaShoppe" [level=3] [ref=e1420]
+          - paragraph [ref=e1421]: Fresh handloom designs just listed — sarees, dupattas and dress materials. Free delivery above ₹1,500. Order now for delivery in 5 days.
+          - generic [ref=e1422]:
+            - link "Shop Now →" [ref=e1423] [cursor=pointer]:
+              - /url: /shop
+            - button "📲" [ref=e1425] [cursor=pointer]
+        - generic [ref=e1427]:
+          - generic [ref=e1429]:
+            - generic [ref=e1430]: 🕉
+            - generic [ref=e1431]: Panchang
+          - heading "Today's Panchang — Kondapalli" [level=3] [ref=e1432]
+          - paragraph [ref=e1433]: Krishna Pratipada Tithi. Rohini Nakshatram. Sunrise 6:12 AM. Rahu Kalam 12:00–1:30 PM. Auspicious for land registration today.
+          - generic [ref=e1434]:
+            - link "Full Panchang →" [ref=e1435] [cursor=pointer]:
+              - /url: /dashboard/pulse
+            - generic [ref=e1436]:
+              - generic [ref=e1437]: 👁 4
+              - button "📲" [ref=e1438] [cursor=pointer]
+        - generic [ref=e1440]:
+          - generic [ref=e1442]:
+            - generic [ref=e1443]: 🌅
+            - generic [ref=e1444]: Motivation
+          - heading "\"Every village has the power to be the best village.\" — APJ Abdul Kalam" [level=3] [ref=e1445]
+          - paragraph [ref=e1446]: Kondapalli is writing its own story — every tree planted and every neighbour helped moves the village forward. Keep going.
+          - generic [ref=e1447]:
+            - link "View Rankings →" [ref=e1448] [cursor=pointer]:
+              - /url: /dashboard/leadership
+            - button "📲" [ref=e1450] [cursor=pointer]
+      - paragraph [ref=e1451]: Showing 16 of 16 public updates
+      - generic [ref=e1452]:
+        - generic [ref=e1455]:
+          - generic [ref=e1456]: Do More with MaaPura
+          - generic [ref=e1457]: Login for the full village experience
+        - generic [ref=e1458]:
+          - generic [ref=e1459]:
+            - generic [ref=e1460]: 🔒
+            - heading "Personal Village Feed" [level=3] [ref=e1461]
+            - paragraph [ref=e1462]: Login for personalized alerts — scheme eligibility, health updates, your leadership rank, and morning briefings.
+            - link "Login with OTP →" [ref=e1463] [cursor=pointer]:
+              - /url: /login
+          - generic [ref=e1464]:
+            - generic [ref=e1465]: 🛒
+            - heading "Shop Village Products" [level=3] [ref=e1466]
+            - paragraph [ref=e1467]: Buy GI-tagged handicrafts directly from village artisans. 85% revenue goes straight to the maker.
+            - link "Visit GramaShoppe →" [ref=e1468] [cursor=pointer]:
+              - /url: /shop
+          - generic [ref=e1469]:
+            - generic [ref=e1470]: 🤲
+            - heading "Support a Village" [level=3] [ref=e1471]
+            - paragraph [ref=e1472]: Donate to village causes. Get an instant 80G income tax certificate and track fund utilization live.
+            - link "GramaDaan →" [ref=e1473] [cursor=pointer]:
+              - /url: /donate
+    - contentinfo [ref=e1474]:
+      - generic [ref=e1476]:
+        - generic [ref=e1477]:
+          - generic [ref=e1478]:
+            - generic [ref=e1480]:
+              - img [ref=e1482]
+              - generic [ref=e1490]:
+                - generic [ref=e1491]: MaaPura
+                - generic [ref=e1492]: The Village OS
+            - paragraph [ref=e1493]: India's first Village Operating System — digitising 95+ villages across Telangana with KYC, health, economy, green, and governance modules.
+            - generic [ref=e1494]:
+              - paragraph [ref=e1495]: "\"If a country is to be corruption free and become a nation of beautiful minds, I strongly feel there are three key societal members who can make a difference.\""
+              - paragraph [ref=e1496]: — Dr. A.P.J. Abdul Kalam
+            - paragraph [ref=e1497]: An initiative of Igniting Minds Organisation
+          - generic [ref=e1498]:
+            - heading "Quick Links" [level=3] [ref=e1499]
+            - list [ref=e1500]:
+              - listitem [ref=e1501]:
+                - link "Home" [ref=e1502] [cursor=pointer]:
+                  - /url: /
+                  - text: Home
+              - listitem [ref=e1504]:
+                - link "About Us" [ref=e1505] [cursor=pointer]:
+                  - /url: /about
+                  - text: About Us
+              - listitem [ref=e1507]:
+                - link "Modules" [ref=e1508] [cursor=pointer]:
+                  - /url: /modules
+                  - text: Modules
+              - listitem [ref=e1510]:
+                - link "GramaShoppe" [ref=e1511] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e1513]:
+                - link "Donate" [ref=e1514] [cursor=pointer]:
+                  - /url: /donate
+                  - text: Donate
+              - listitem [ref=e1516]:
+                - link "Events" [ref=e1517] [cursor=pointer]:
+                  - /url: /events
+                  - text: Events
+              - listitem [ref=e1519]:
+                - link "CSR Partner" [ref=e1520] [cursor=pointer]:
+                  - /url: /csr
+                  - text: CSR Partner
+              - listitem [ref=e1522]:
+                - link "Pulse" [ref=e1523] [cursor=pointer]:
+                  - /url: /pulse
+                  - text: Pulse
+          - generic [ref=e1525]:
+            - heading "Modules" [level=3] [ref=e1526]
+            - list [ref=e1527]:
+              - listitem [ref=e1528]:
+                - link "VillageKYC" [ref=e1529] [cursor=pointer]:
+                  - /url: /modules
+                  - text: VillageKYC
+              - listitem [ref=e1531]:
+                - link "HealthPlus" [ref=e1532] [cursor=pointer]:
+                  - /url: /modules
+                  - text: HealthPlus
+              - listitem [ref=e1534]:
+                - link "EconoRise" [ref=e1535] [cursor=pointer]:
+                  - /url: /modules
+                  - text: EconoRise
+              - listitem [ref=e1537]:
+                - link "GreenVillage" [ref=e1538] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GreenVillage
+              - listitem [ref=e1540]:
+                - link "GramaShoppe" [ref=e1541] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e1543]:
+                - link "GovConnect" [ref=e1544] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GovConnect
+              - listitem [ref=e1546]:
+                - link "SakhiNet" [ref=e1547] [cursor=pointer]:
+                  - /url: /modules
+                  - text: SakhiNet
+          - generic [ref=e1549]:
+            - heading "Connect" [level=3] [ref=e1550]
+            - generic [ref=e1551]:
+              - link "✉ hello@maapura.org" [ref=e1552] [cursor=pointer]:
+                - /url: mailto:hello@maapura.org
+                - generic [ref=e1553]: ✉
+                - text: hello@maapura.org
+              - link "🌐 maapura.org" [ref=e1554] [cursor=pointer]:
+                - /url: https://maapura.org
+                - generic [ref=e1555]: 🌐
+                - text: maapura.org
+              - generic [ref=e1556]:
+                - generic [ref=e1557]: 📍
+                - text: Hyderabad, Telangana
+            - heading "Follow Us" [level=3] [ref=e1558]
+            - generic [ref=e1559]:
+              - link "WhatsApp" [ref=e1560] [cursor=pointer]:
+                - /url: https://wa.me/919000000000
+                - img [ref=e1561]
+              - link "Instagram" [ref=e1563] [cursor=pointer]:
+                - /url: https://instagram.com/maapura
+                - img [ref=e1564]
+              - link "Twitter/X" [ref=e1566] [cursor=pointer]:
+                - /url: https://twitter.com/maapura_org
+                - img [ref=e1567]
+              - link "Facebook" [ref=e1569] [cursor=pointer]:
+                - /url: https://facebook.com/maapura
+                - img [ref=e1570]
+        - generic [ref=e1572]:
+          - generic [ref=e1573]:
+            - generic [ref=e1574]: 🏛️
+            - text: 80G Tax Benefit
+          - generic [ref=e1575]:
+            - generic [ref=e1576]: 🌐
+            - text: NGO Darpan
+          - generic [ref=e1577]:
+            - generic [ref=e1578]: ✅
+            - text: Section 8
+          - generic [ref=e1579]:
+            - generic [ref=e1580]: 🇮🇳
+            - text: Regd. India
+          - generic [ref=e1581]:
+            - generic [ref=e1582]: 🌱
+            - text: 95+ Villages · 1.2 Lakh+ Lives
+        - generic [ref=e1583]:
+          - link "Privacy Policy" [ref=e1584] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=e1585] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=e1586] [cursor=pointer]:
+            - /url: /refund
+          - link "Cancellation Policy" [ref=e1587] [cursor=pointer]:
+            - /url: /cancellation
+          - link "Shipping Policy" [ref=e1588] [cursor=pointer]:
+            - /url: /shipping
+          - link "Contact Us" [ref=e1589] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e1590]:
+          - generic [ref=e1591]: © 2026 Igniting Minds Organisation · All rights reserved
+          - generic [ref=e1592]:
+            - link "Privacy Policy" [ref=e1593] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Use" [ref=e1594] [cursor=pointer]:
+              - /url: /terms
+            - generic [ref=e1595]: ·
+            - generic [ref=e1596]: maapura.org
+  - alert [ref=e213]: MaaPura Pulse

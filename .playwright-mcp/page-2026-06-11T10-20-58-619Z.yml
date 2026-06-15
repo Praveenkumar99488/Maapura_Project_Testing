@@ -1,0 +1,398 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - link "MaaPura Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]:
+          - img [ref=e8]
+          - generic [ref=e16]:
+            - generic [ref=e17]: MaaPura
+            - generic [ref=e18]: The Village OS
+      - generic [ref=e19]:
+        - link "Home" [ref=e20] [cursor=pointer]:
+          - /url: /
+        - link "About" [ref=e21] [cursor=pointer]:
+          - /url: /about
+        - link "Modules" [ref=e22] [cursor=pointer]:
+          - /url: /modules
+        - link "GramaShoppe" [ref=e23] [cursor=pointer]:
+          - /url: /shop
+        - link "Donate" [ref=e24] [cursor=pointer]:
+          - /url: /donate
+        - link "Events" [ref=e25] [cursor=pointer]:
+          - /url: /events
+        - link "CSR" [ref=e26] [cursor=pointer]:
+          - /url: /csr
+          - text: CSR
+        - link "Pulse" [ref=e28] [cursor=pointer]:
+          - /url: /pulse
+        - link "Find Village →" [ref=e30] [cursor=pointer]:
+          - /url: /login
+    - generic [ref=e32]:
+      - generic [ref=e33]: 🏛️ Schedule VII · Section 135 · MCA 2013 · BRSR Ready
+      - heading "Transform Your CSR. Empower Real Villages." [level=1] [ref=e35]:
+        - text: Transform Your CSR.
+        - text: Empower Real Villages.
+      - paragraph [ref=e36]: GPS-verified impact · Automated BRSR reports · Real-time dashboards · MCA-compliant certificates
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - generic [ref=e39]: —
+          - generic [ref=e40]: CSR Deployed
+        - generic [ref=e41]:
+          - generic [ref=e42]: —
+          - generic [ref=e43]: Villages
+        - generic [ref=e44]:
+          - generic [ref=e45]: —
+          - generic [ref=e46]: CO₂ Offset
+        - generic [ref=e47]:
+          - generic [ref=e48]: —
+          - generic [ref=e49]: GPS Records
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e54]:
+          - heading "🎁What You Get as a CSR Partner" [level=2] [ref=e55]
+          - paragraph [ref=e56]: Complete compliance + impact documentation package
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - generic [ref=e59]: 📜
+            - generic [ref=e60]: CSR Certificate
+            - generic [ref=e61]: MCA Compliant
+            - paragraph [ref=e62]: Form CSR-1 registered agency certificate. Full Section 135 documentation for your board filing.
+          - generic [ref=e63]:
+            - generic [ref=e64]: 📊
+            - generic [ref=e65]: Impact Report
+            - generic [ref=e66]: GPS Verified
+            - paragraph [ref=e67]: Quarterly geo-tagged photo evidence. Beneficiary data, tree counts, fund trails — all downloadable.
+          - generic [ref=e68]:
+            - generic [ref=e69]: 🌐
+            - generic [ref=e70]: ESG / BRSR Filing
+            - generic [ref=e71]: SEBI Aligned
+            - paragraph [ref=e72]: Annual ESG narrative, SDG mapping, BRSR table data prepped for your sustainability report.
+      - link "Partner With Us — Get a Custom CSR Proposal →" [ref=e73] [cursor=pointer]:
+        - /url: "#inquiry"
+      - generic [ref=e74]:
+        - generic [ref=e77]:
+          - heading "🗂️CSR Activity Areas" [level=2] [ref=e78]
+          - paragraph [ref=e79]: Schedule VII of the Companies Act, 2013 aligned programs
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - generic [ref=e82]: 🌳
+            - generic [ref=e83]:
+              - heading "Reforestation" [level=3] [ref=e84]
+              - generic [ref=e85]: CSR
+            - paragraph [ref=e86]: Native tree planting drives with CO₂ offsets documented via geo-tagged photos.
+            - generic [ref=e87]: 💡 ₹500/tree · 22 kg CO₂/year · GI-tagged species
+            - generic [ref=e88]:
+              - generic [ref=e89]: SDG 13
+              - generic [ref=e90]: SDG 15
+          - generic [ref=e91]:
+            - generic [ref=e92]: 📚
+            - generic [ref=e93]:
+              - heading "Rural Education" [level=3] [ref=e94]
+              - generic [ref=e95]: CSR
+            - paragraph [ref=e96]: Digital labs, scholarships, school infrastructure in KGBVs and ashram schools.
+            - generic [ref=e97]: 💡 ₹1,500/child/year · 48-week programs
+            - generic [ref=e98]:
+              - generic [ref=e99]: SDG 4
+              - generic [ref=e100]: SDG 10
+          - generic [ref=e101]:
+            - generic [ref=e102]: 🏥
+            - generic [ref=e103]:
+              - heading "Village Health" [level=3] [ref=e104]
+              - generic [ref=e105]: CSR
+            - paragraph [ref=e106]: Mobile health camps, telemedicine, maternal care, senior citizen programs.
+            - generic [ref=e107]: 💡 ₹500/health camp participant
+            - generic [ref=e108]:
+              - generic [ref=e109]: SDG 3
+              - generic [ref=e110]: SDG 1
+          - generic [ref=e111]:
+            - generic [ref=e112]: 🧵
+            - generic [ref=e113]:
+              - heading "Artisan Skills" [level=3] [ref=e114]
+              - generic [ref=e115]: CSR
+            - paragraph [ref=e116]: GI-craft training, equipment provision, e-commerce onboarding via GramaShoppe.
+            - generic [ref=e117]: 💡 ₹3,000/artisan fully equipped
+            - generic [ref=e118]:
+              - generic [ref=e119]: SDG 8
+              - generic [ref=e120]: SDG 1
+          - generic [ref=e121]:
+            - generic [ref=e122]: 💧
+            - generic [ref=e123]:
+              - heading "Water Conservation" [level=3] [ref=e124]
+              - generic [ref=e125]: CSR
+            - paragraph [ref=e126]: Rainwater harvesting, check dams, borewell recharge in water-stressed villages.
+            - generic [ref=e127]: 💡 ₹50,000/RWH unit · 50,000 L/year harvest
+            - generic [ref=e128]:
+              - generic [ref=e129]: SDG 6
+              - generic [ref=e130]: SDG 11
+          - generic [ref=e131]:
+            - generic [ref=e132]: 👴
+            - generic [ref=e133]:
+              - heading "Elderly Care" [level=3] [ref=e134]
+              - generic [ref=e135]: CSR
+            - paragraph [ref=e136]: Palliative support, meal programs, isolation prevention with digital monitoring.
+            - generic [ref=e137]: 💡 ₹25/meal · 500+ seniors supported
+            - generic [ref=e138]:
+              - generic [ref=e139]: SDG 3
+              - generic [ref=e140]: SDG 10
+      - generic [ref=e141]:
+        - generic [ref=e144]:
+          - heading "🤝Why Partner with MaaPura?" [level=2] [ref=e145]
+          - paragraph [ref=e146]: Trusted by corporates for transparent, last-mile CSR delivery
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - generic [ref=e149]: 📊
+            - generic [ref=e150]:
+              - generic [ref=e151]: Real-time Dashboards
+              - generic [ref=e152]: Track impact live. Tree geo-tags, beneficiary photos, fund trails — updated daily.
+          - generic [ref=e153]:
+            - generic [ref=e154]: 📋
+            - generic [ref=e155]:
+              - generic [ref=e156]: MCA-compliant Reports
+              - generic [ref=e157]: Quarterly ESG reports, Section 135 documentation, audit trails ready for board.
+          - generic [ref=e158]:
+            - generic [ref=e159]: 🌾
+            - generic [ref=e160]:
+              - generic [ref=e161]: Last-mile Execution
+              - generic [ref=e162]: Village-level teams. No middlemen. Direct gram panchayat partnerships.
+          - generic [ref=e163]:
+            - generic [ref=e164]: 🤝
+            - generic [ref=e165]:
+              - generic [ref=e166]: Employee Engagement
+              - generic [ref=e167]: Volunteer days, artisan marketplace visits, village immersion programs for teams.
+          - generic [ref=e168]:
+            - generic [ref=e169]: 🔒
+            - generic [ref=e170]:
+              - generic [ref=e171]: FCRA Ready
+              - generic [ref=e172]: Foreign CSR contributions accepted. Full regulatory compliance and documentation.
+          - generic [ref=e173]:
+            - generic [ref=e174]: 🏆
+            - generic [ref=e175]:
+              - generic [ref=e176]: Award Recognition
+              - generic [ref=e177]: Nominate for GreenCo, CII-ITC sustainability awards. ESG ratings support.
+      - generic [ref=e179]:
+        - generic [ref=e180]: ⚖️
+        - generic [ref=e181]:
+          - generic [ref=e182]:
+            - heading "MCA CSR Compliance Note" [level=3] [ref=e183]
+            - generic [ref=e184]: Section 135
+          - paragraph [ref=e185]: Under Section 135 of the Companies Act, 2013, companies with net worth ≥₹500 Cr, turnover ≥₹1,000 Cr, or net profit ≥₹5 Cr must spend 2% of average 3-year net profit on CSR. MaaPura's programs align with Schedule VII. All expenditure is eligible for CSR reporting per MCA guidelines. We issue Form CSR-1 registered implementing agency certificates.
+      - generic [ref=e186]:
+        - generic [ref=e189]:
+          - heading "📬Get Your Custom CSR Proposal" [level=2] [ref=e190]
+          - paragraph [ref=e191]: We'll design a program around your budget, geography, and SDG goals
+        - generic [ref=e192]:
+          - generic [ref=e195]:
+            - generic [ref=e196]:
+              - generic [ref=e197]:
+                - generic [ref=e198]: Company Name *
+                - textbox "Acme Corp Ltd" [ref=e199]
+              - generic [ref=e200]:
+                - generic [ref=e201]: Contact Name *
+                - textbox "Full name" [ref=e202]
+              - generic [ref=e203]:
+                - generic [ref=e204]: Work Email *
+                - textbox "you@company.com" [ref=e205]
+              - generic [ref=e206]:
+                - generic [ref=e207]: Annual CSR Budget (approx.)
+                - textbox "₹10,00,000+" [ref=e208]
+            - generic [ref=e209]:
+              - generic [ref=e210]: Focus Area
+              - combobox [ref=e211]:
+                - option "Select area of interest…" [selected]
+                - option "🌳 Reforestation"
+                - option "📚 Rural Education"
+                - option "🏥 Village Health"
+                - option "🧵 Artisan Skills"
+                - option "💧 Water Conservation"
+                - option "👴 Elderly Care"
+                - option "🌟 Multi-area programme"
+            - generic [ref=e212]:
+              - generic [ref=e213]: Additional Message
+              - textbox "Tell us about your CSR goals, target geographies, or special requirements…" [ref=e214]
+            - button "Request CSR Proposal →" [ref=e215] [cursor=pointer]
+            - paragraph [ref=e216]: Or email csr@maapura.org · +91 99999 99999
+          - generic [ref=e217]:
+            - generic [ref=e218]:
+              - generic [ref=e219]: What Happens Next
+              - generic [ref=e220]:
+                - generic [ref=e221]: "1"
+                - generic [ref=e222]:
+                  - generic [ref=e223]: Our team reviews your inquiry
+                  - generic [ref=e224]: Same day
+              - generic [ref=e225]:
+                - generic [ref=e226]: "2"
+                - generic [ref=e227]:
+                  - generic [ref=e228]: Custom proposal with impact projections
+                  - generic [ref=e229]: 2 business days
+              - generic [ref=e230]:
+                - generic [ref=e231]: "3"
+                - generic [ref=e232]:
+                  - generic [ref=e233]: Site visit + program alignment
+                  - generic [ref=e234]: Week 1
+              - generic [ref=e235]:
+                - generic [ref=e236]: "4"
+                - generic [ref=e237]:
+                  - generic [ref=e238]: CSR agreement + onboarding
+                  - generic [ref=e239]: Week 2
+            - generic [ref=e240]:
+              - generic [ref=e241]: SDG Coverage
+              - generic [ref=e242]:
+                - generic [ref=e243]: SDG 1
+                - generic [ref=e244]: SDG 2
+                - generic [ref=e245]: SDG 3
+                - generic [ref=e246]: SDG 4
+                - generic [ref=e247]: SDG 6
+                - generic [ref=e248]: SDG 8
+                - generic [ref=e249]: SDG 10
+                - generic [ref=e250]: SDG 11
+                - generic [ref=e251]: SDG 13
+                - generic [ref=e252]: SDG 15
+              - paragraph [ref=e253]: Our programs directly contribute to 10 UN Sustainable Development Goals.
+    - contentinfo [ref=e254]:
+      - generic [ref=e256]:
+        - generic [ref=e257]:
+          - generic [ref=e258]:
+            - generic [ref=e260]:
+              - img [ref=e262]
+              - generic [ref=e270]:
+                - generic [ref=e271]: MaaPura
+                - generic [ref=e272]: The Village OS
+            - paragraph [ref=e273]: India's first Village Operating System — digitising 95+ villages across Telangana with KYC, health, economy, green, and governance modules.
+            - generic [ref=e274]:
+              - paragraph [ref=e275]: "\"If a country is to be corruption free and become a nation of beautiful minds, I strongly feel there are three key societal members who can make a difference.\""
+              - paragraph [ref=e276]: — Dr. A.P.J. Abdul Kalam
+            - paragraph [ref=e277]: An initiative of Igniting Minds Organisation
+          - generic [ref=e278]:
+            - heading "Quick Links" [level=3] [ref=e279]
+            - list [ref=e280]:
+              - listitem [ref=e281]:
+                - link "Home" [ref=e282] [cursor=pointer]:
+                  - /url: /
+                  - text: Home
+              - listitem [ref=e284]:
+                - link "About Us" [ref=e285] [cursor=pointer]:
+                  - /url: /about
+                  - text: About Us
+              - listitem [ref=e287]:
+                - link "Modules" [ref=e288] [cursor=pointer]:
+                  - /url: /modules
+                  - text: Modules
+              - listitem [ref=e290]:
+                - link "GramaShoppe" [ref=e291] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e293]:
+                - link "Donate" [ref=e294] [cursor=pointer]:
+                  - /url: /donate
+                  - text: Donate
+              - listitem [ref=e296]:
+                - link "Events" [ref=e297] [cursor=pointer]:
+                  - /url: /events
+                  - text: Events
+              - listitem [ref=e299]:
+                - link "CSR Partner" [ref=e300] [cursor=pointer]:
+                  - /url: /csr
+                  - text: CSR Partner
+              - listitem [ref=e302]:
+                - link "Pulse" [ref=e303] [cursor=pointer]:
+                  - /url: /pulse
+                  - text: Pulse
+          - generic [ref=e305]:
+            - heading "Modules" [level=3] [ref=e306]
+            - list [ref=e307]:
+              - listitem [ref=e308]:
+                - link "VillageKYC" [ref=e309] [cursor=pointer]:
+                  - /url: /modules
+                  - text: VillageKYC
+              - listitem [ref=e311]:
+                - link "HealthPlus" [ref=e312] [cursor=pointer]:
+                  - /url: /modules
+                  - text: HealthPlus
+              - listitem [ref=e314]:
+                - link "EconoRise" [ref=e315] [cursor=pointer]:
+                  - /url: /modules
+                  - text: EconoRise
+              - listitem [ref=e317]:
+                - link "GreenVillage" [ref=e318] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GreenVillage
+              - listitem [ref=e320]:
+                - link "GramaShoppe" [ref=e321] [cursor=pointer]:
+                  - /url: /shop
+                  - text: GramaShoppe
+              - listitem [ref=e323]:
+                - link "GovConnect" [ref=e324] [cursor=pointer]:
+                  - /url: /modules
+                  - text: GovConnect
+              - listitem [ref=e326]:
+                - link "SakhiNet" [ref=e327] [cursor=pointer]:
+                  - /url: /modules
+                  - text: SakhiNet
+          - generic [ref=e329]:
+            - heading "Connect" [level=3] [ref=e330]
+            - generic [ref=e331]:
+              - link "✉ hello@maapura.org" [ref=e332] [cursor=pointer]:
+                - /url: mailto:hello@maapura.org
+                - generic [ref=e333]: ✉
+                - text: hello@maapura.org
+              - link "🌐 maapura.org" [ref=e334] [cursor=pointer]:
+                - /url: https://maapura.org
+                - generic [ref=e335]: 🌐
+                - text: maapura.org
+              - generic [ref=e336]:
+                - generic [ref=e337]: 📍
+                - text: Hyderabad, Telangana
+            - heading "Follow Us" [level=3] [ref=e338]
+            - generic [ref=e339]:
+              - link "WhatsApp" [ref=e340] [cursor=pointer]:
+                - /url: https://wa.me/919000000000
+                - img [ref=e341]
+              - link "Instagram" [ref=e343] [cursor=pointer]:
+                - /url: https://instagram.com/maapura
+                - img [ref=e344]
+              - link "Twitter/X" [ref=e346] [cursor=pointer]:
+                - /url: https://twitter.com/maapura_org
+                - img [ref=e347]
+              - link "Facebook" [ref=e349] [cursor=pointer]:
+                - /url: https://facebook.com/maapura
+                - img [ref=e350]
+        - generic [ref=e352]:
+          - generic [ref=e353]:
+            - generic [ref=e354]: 🏛️
+            - text: 80G Tax Benefit
+          - generic [ref=e355]:
+            - generic [ref=e356]: 🌐
+            - text: NGO Darpan
+          - generic [ref=e357]:
+            - generic [ref=e358]: ✅
+            - text: Section 8
+          - generic [ref=e359]:
+            - generic [ref=e360]: 🇮🇳
+            - text: Regd. India
+          - generic [ref=e361]:
+            - generic [ref=e362]: 🌱
+            - text: 95+ Villages · 1.2 Lakh+ Lives
+        - generic [ref=e363]:
+          - link "Privacy Policy" [ref=e364] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Service" [ref=e365] [cursor=pointer]:
+            - /url: /terms
+          - link "Refund Policy" [ref=e366] [cursor=pointer]:
+            - /url: /refund
+          - link "Cancellation Policy" [ref=e367] [cursor=pointer]:
+            - /url: /cancellation
+          - link "Shipping Policy" [ref=e368] [cursor=pointer]:
+            - /url: /shipping
+          - link "Contact Us" [ref=e369] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e370]:
+          - generic [ref=e371]: © 2026 Igniting Minds Organisation · All rights reserved
+          - generic [ref=e372]:
+            - link "Privacy Policy" [ref=e373] [cursor=pointer]:
+              - /url: /privacy
+            - link "Terms of Use" [ref=e374] [cursor=pointer]:
+              - /url: /terms
+            - generic [ref=e375]: ·
+            - generic [ref=e376]: maapura.org
+  - alert [ref=e377]
